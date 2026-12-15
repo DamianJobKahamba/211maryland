@@ -1,0 +1,16 @@
+term,odds_ratio,ci_low,ci_high,p_value
+County: Baltimore County vs Baltimore City,1.113,0.797,1.553,0.5306
+County: Prince George's vs Baltimore City,0.832,0.596,1.16,0.2777
+County: Montgomery vs Baltimore City,1.299,0.897,1.881,0.1663
+County: Anne Arundel vs Baltimore City,1.455,0.91,2.324,0.1172
+County: Other counties vs Baltimore City,0.639,0.423,0.965,0.0333
+Facility type: Crisis stabilization vs Inpatient psychiatric,1.634,1.188,2.249,0.0026
+Facility type: Residential vs Inpatient psychiatric,0.779,0.558,1.088,0.1432
+Facility type: Outpatient / IOP vs Inpatient psychiatric,1.852,1.371,2.5,0.0001
+Discharge barrier: Housing vs None,0.493,0.365,0.666,0.0
+Discharge barrier: Insurance vs None,0.587,0.44,0.782,0.0003
+Discharge barrier: Transportation vs None,0.587,0.397,0.869,0.0077
+Age group: Adult vs Child / youth,1.501,1.12,2.011,0.0066
+Age group: Older adult vs Child / youth,0.898,0.627,1.287,0.5585
+Contact attempts (per +1 SD = 1.5 attempts),1.433,1.276,1.611,0.0
+Days to first contact (per +1 SD = 1.8 days),0.589,0.524,0.661,0.0

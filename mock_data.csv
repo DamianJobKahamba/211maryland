@@ -1,0 +1,1501 @@
+record_id,period,county,facility,barrier,age_group,contact_attempts,days_to_contact,placed_7d
+1,Jul 2025,Prince George's,Residential,Insurance,Adult,2,4,0
+2,Apr 2026,Prince George's,Inpatient psychiatric,Transportation,Child / youth,4,3,1
+3,Dec 2026,Prince George's,Outpatient / IOP,Insurance,Older adult,3,4,0
+4,Dec 2026,Baltimore City,Residential,Housing,Older adult,2,2,0
+5,May 2026,Prince George's,Outpatient / IOP,Insurance,Adult,2,4,1
+6,Mar 2025,Baltimore County,Outpatient / IOP,None,Adult,5,5,1
+7,Apr 2026,Baltimore City,Crisis stabilization,Housing,Older adult,5,0,1
+8,Jan 2026,Prince George's,Outpatient / IOP,Insurance,Adult,3,1,1
+9,Dec 2025,Baltimore County,Inpatient psychiatric,None,Child / youth,1,1,1
+10,Oct 2025,Baltimore County,Crisis stabilization,Housing,Adult,4,4,1
+11,Jul 2025,Anne Arundel,Crisis stabilization,None,Adult,1,0,0
+12,May 2025,Baltimore City,Crisis stabilization,Insurance,Adult,2,4,0
+13,May 2026,Baltimore County,Residential,Housing,Adult,3,1,1
+14,Oct 2026,Other counties,Inpatient psychiatric,None,Adult,2,5,1
+15,Apr 2025,Baltimore City,Residential,Insurance,Adult,3,1,1
+16,Jan 2026,Anne Arundel,Residential,Housing,Child / youth,1,0,0
+17,Feb 2026,Montgomery,Crisis stabilization,None,Adult,2,4,0
+18,Mar 2026,Prince George's,Crisis stabilization,Insurance,Adult,3,1,1
+19,Jun 2025,Baltimore City,Inpatient psychiatric,None,Adult,1,5,1
+20,Jul 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,2,6,1
+21,Oct 2025,Anne Arundel,Crisis stabilization,None,Adult,3,4,1
+22,Feb 2026,Montgomery,Outpatient / IOP,None,Adult,1,5,0
+23,Sep 2026,Baltimore City,Outpatient / IOP,None,Adult,1,3,1
+24,Jun 2026,Baltimore City,Crisis stabilization,None,Adult,5,4,1
+25,Jun 2025,Prince George's,Outpatient / IOP,None,Older adult,1,6,0
+26,May 2025,Baltimore County,Crisis stabilization,Transportation,Child / youth,1,0,0
+27,Jun 2025,Prince George's,Residential,None,Child / youth,5,5,1
+28,Jul 2025,Baltimore City,Residential,Transportation,Adult,3,0,0
+29,Jul 2026,Baltimore County,Inpatient psychiatric,Insurance,Adult,5,2,1
+30,Aug 2025,Baltimore City,Crisis stabilization,Transportation,Adult,2,1,1
+31,Jul 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,6,1
+32,Jan 2026,Other counties,Residential,None,Adult,2,2,1
+33,Jul 2026,Prince George's,Crisis stabilization,Insurance,Adult,1,4,0
+34,Nov 2025,Baltimore City,Outpatient / IOP,None,Older adult,5,2,0
+35,Jan 2025,Baltimore City,Outpatient / IOP,Transportation,Adult,2,4,1
+36,Dec 2025,Baltimore County,Outpatient / IOP,Housing,Adult,2,6,0
+37,Oct 2025,Anne Arundel,Residential,None,Adult,6,0,1
+38,Mar 2026,Baltimore City,Outpatient / IOP,None,Adult,3,2,1
+39,Oct 2026,Baltimore City,Outpatient / IOP,None,Older adult,2,2,1
+40,Jul 2026,Other counties,Residential,Insurance,Adult,4,3,0
+41,May 2026,Baltimore County,Residential,None,Older adult,4,2,1
+42,Jun 2026,Anne Arundel,Residential,None,Adult,1,3,1
+43,Oct 2025,Montgomery,Crisis stabilization,None,Child / youth,4,0,1
+44,Mar 2026,Montgomery,Inpatient psychiatric,Insurance,Older adult,6,3,1
+45,Feb 2025,Baltimore City,Crisis stabilization,None,Older adult,6,4,1
+46,Aug 2026,Prince George's,Outpatient / IOP,None,Adult,1,0,1
+47,Aug 2026,Prince George's,Outpatient / IOP,Housing,Adult,6,4,1
+48,Oct 2025,Prince George's,Inpatient psychiatric,Insurance,Older adult,4,3,0
+49,Dec 2025,Anne Arundel,Residential,None,Child / youth,5,2,1
+50,Sep 2025,Anne Arundel,Residential,None,Adult,2,3,1
+51,Nov 2025,Other counties,Outpatient / IOP,Insurance,Adult,1,0,1
+52,Jun 2025,Baltimore County,Crisis stabilization,None,Adult,1,0,1
+53,Aug 2026,Baltimore County,Outpatient / IOP,Transportation,Adult,3,2,1
+54,Jun 2026,Prince George's,Inpatient psychiatric,Housing,Adult,3,1,0
+55,Apr 2025,Other counties,Crisis stabilization,Housing,Adult,3,3,0
+56,Oct 2025,Anne Arundel,Inpatient psychiatric,None,Adult,3,0,1
+57,Apr 2026,Baltimore City,Residential,Housing,Adult,3,4,0
+58,Oct 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,2,0,1
+59,Jan 2026,Other counties,Crisis stabilization,Insurance,Older adult,1,1,1
+60,Apr 2026,Baltimore County,Inpatient psychiatric,Housing,Adult,1,4,1
+61,May 2026,Prince George's,Outpatient / IOP,Housing,Adult,1,0,0
+62,Sep 2025,Baltimore City,Outpatient / IOP,None,Older adult,1,3,1
+63,Jan 2025,Baltimore County,Outpatient / IOP,None,Adult,4,2,1
+64,May 2026,Baltimore City,Crisis stabilization,None,Adult,1,1,1
+65,Oct 2025,Anne Arundel,Inpatient psychiatric,Housing,Older adult,3,0,0
+66,Mar 2026,Prince George's,Inpatient psychiatric,None,Older adult,2,2,1
+67,Aug 2026,Other counties,Outpatient / IOP,Insurance,Adult,1,2,0
+68,Jan 2026,Prince George's,Crisis stabilization,None,Older adult,5,1,1
+69,Mar 2026,Baltimore City,Residential,None,Adult,6,4,1
+70,Apr 2026,Baltimore City,Crisis stabilization,None,Adult,3,2,1
+71,Aug 2026,Prince George's,Outpatient / IOP,None,Child / youth,1,3,0
+72,Apr 2026,Anne Arundel,Residential,Housing,Adult,5,5,1
+73,Mar 2025,Montgomery,Crisis stabilization,None,Adult,5,4,1
+74,Sep 2025,Prince George's,Inpatient psychiatric,Transportation,Child / youth,7,2,0
+75,Mar 2025,Baltimore City,Residential,Insurance,Older adult,3,5,1
+76,Apr 2026,Baltimore City,Outpatient / IOP,None,Adult,3,6,1
+77,Aug 2025,Baltimore City,Outpatient / IOP,None,Child / youth,6,0,1
+78,Jun 2025,Baltimore City,Crisis stabilization,Housing,Adult,1,3,1
+79,Jun 2026,Montgomery,Residential,Housing,Older adult,3,6,0
+80,Jul 2025,Prince George's,Inpatient psychiatric,None,Older adult,4,3,1
+81,Oct 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,3,1
+82,Feb 2026,Prince George's,Inpatient psychiatric,Insurance,Child / youth,3,3,0
+83,Dec 2026,Baltimore County,Residential,Housing,Adult,4,1,1
+84,Apr 2025,Baltimore City,Residential,None,Older adult,2,3,1
+85,Apr 2026,Prince George's,Crisis stabilization,None,Adult,2,2,1
+86,Mar 2026,Prince George's,Outpatient / IOP,Housing,Adult,4,1,0
+87,Feb 2026,Baltimore City,Residential,Housing,Adult,2,2,0
+88,Sep 2026,Baltimore City,Inpatient psychiatric,None,Older adult,1,3,0
+89,Feb 2026,Other counties,Inpatient psychiatric,None,Adult,2,4,0
+90,Sep 2026,Montgomery,Outpatient / IOP,Insurance,Adult,5,2,0
+91,Feb 2026,Montgomery,Outpatient / IOP,None,Older adult,5,2,1
+92,Aug 2025,Baltimore County,Residential,None,Older adult,1,5,0
+93,Dec 2026,Baltimore City,Residential,None,Adult,2,5,0
+94,Apr 2025,Other counties,Inpatient psychiatric,Housing,Adult,4,6,1
+95,Feb 2025,Montgomery,Outpatient / IOP,Insurance,Child / youth,2,6,0
+96,Jul 2025,Other counties,Inpatient psychiatric,Insurance,Adult,2,2,0
+97,Aug 2026,Baltimore County,Residential,None,Older adult,5,1,0
+98,May 2026,Anne Arundel,Outpatient / IOP,None,Adult,3,2,0
+99,May 2026,Montgomery,Crisis stabilization,Housing,Adult,2,0,1
+100,Feb 2026,Baltimore City,Residential,Housing,Child / youth,1,1,1
+101,Apr 2025,Prince George's,Outpatient / IOP,Insurance,Adult,1,4,0
+102,Feb 2026,Baltimore City,Outpatient / IOP,Housing,Adult,2,1,1
+103,Mar 2025,Anne Arundel,Residential,Insurance,Older adult,2,4,0
+104,Aug 2026,Prince George's,Outpatient / IOP,None,Older adult,3,5,1
+105,May 2026,Other counties,Inpatient psychiatric,None,Adult,4,5,1
+106,Jan 2025,Other counties,Crisis stabilization,Housing,Older adult,4,2,0
+107,Sep 2026,Baltimore City,Outpatient / IOP,None,Older adult,3,2,1
+108,Oct 2026,Anne Arundel,Outpatient / IOP,None,Adult,1,5,1
+109,Jul 2025,Montgomery,Crisis stabilization,None,Older adult,3,7,0
+110,Dec 2025,Anne Arundel,Crisis stabilization,None,Child / youth,3,4,0
+111,Dec 2025,Prince George's,Outpatient / IOP,None,Child / youth,3,5,0
+112,Nov 2025,Prince George's,Inpatient psychiatric,Housing,Adult,4,0,0
+113,Apr 2025,Anne Arundel,Outpatient / IOP,Housing,Adult,1,1,1
+114,Jun 2026,Montgomery,Inpatient psychiatric,Transportation,Adult,1,2,1
+115,Jan 2026,Baltimore City,Residential,Insurance,Older adult,2,2,0
+116,Jul 2025,Baltimore County,Inpatient psychiatric,Housing,Child / youth,2,2,1
+117,Jun 2025,Baltimore County,Crisis stabilization,Insurance,Adult,4,4,1
+118,Nov 2026,Baltimore County,Crisis stabilization,Insurance,Adult,1,4,1
+119,Jan 2025,Other counties,Inpatient psychiatric,None,Adult,2,4,1
+120,Mar 2026,Baltimore City,Residential,Insurance,Older adult,5,1,0
+121,Feb 2026,Baltimore City,Residential,None,Child / youth,2,6,0
+122,Aug 2026,Prince George's,Outpatient / IOP,Housing,Child / youth,3,1,1
+123,Aug 2026,Baltimore City,Crisis stabilization,None,Adult,2,2,1
+124,Mar 2025,Baltimore City,Inpatient psychiatric,Insurance,Child / youth,1,6,1
+125,Oct 2025,Baltimore City,Residential,None,Adult,4,1,1
+126,Apr 2025,Baltimore County,Outpatient / IOP,None,Adult,5,4,1
+127,Aug 2026,Baltimore County,Crisis stabilization,None,Adult,5,0,1
+128,Oct 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,5,1,1
+129,Jan 2026,Other counties,Residential,Insurance,Adult,3,2,1
+130,Mar 2025,Montgomery,Inpatient psychiatric,Housing,Adult,1,6,1
+131,Jun 2026,Baltimore City,Inpatient psychiatric,None,Child / youth,3,3,1
+132,Jun 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,2,0,1
+133,Aug 2025,Montgomery,Inpatient psychiatric,Housing,Older adult,3,1,0
+134,Jan 2025,Prince George's,Residential,Transportation,Adult,1,4,0
+135,Jul 2025,Baltimore County,Outpatient / IOP,None,Adult,5,1,1
+136,Jul 2025,Baltimore City,Outpatient / IOP,None,Adult,3,0,1
+137,Feb 2026,Baltimore City,Inpatient psychiatric,None,Adult,6,7,0
+138,Jul 2025,Baltimore County,Crisis stabilization,Housing,Adult,2,1,1
+139,Dec 2025,Other counties,Crisis stabilization,Insurance,Adult,1,5,1
+140,Sep 2026,Prince George's,Outpatient / IOP,None,Adult,4,4,0
+141,Mar 2025,Baltimore County,Residential,Housing,Adult,2,2,0
+142,Aug 2025,Baltimore City,Inpatient psychiatric,None,Older adult,4,0,1
+143,Dec 2025,Other counties,Crisis stabilization,None,Adult,2,3,1
+144,Jun 2025,Baltimore County,Inpatient psychiatric,Housing,Child / youth,1,3,1
+145,Nov 2026,Baltimore County,Crisis stabilization,Housing,Older adult,1,4,1
+146,Jan 2025,Baltimore City,Outpatient / IOP,None,Adult,3,5,1
+147,Apr 2026,Prince George's,Crisis stabilization,Insurance,Older adult,2,2,0
+148,Jul 2025,Prince George's,Inpatient psychiatric,None,Child / youth,1,6,0
+149,Feb 2026,Baltimore City,Crisis stabilization,None,Adult,3,1,1
+150,Sep 2026,Anne Arundel,Outpatient / IOP,None,Adult,5,5,0
+151,Jul 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,4,5,0
+152,Jan 2026,Prince George's,Inpatient psychiatric,None,Adult,1,1,1
+153,Mar 2026,Prince George's,Inpatient psychiatric,None,Adult,5,3,0
+154,Jan 2025,Prince George's,Residential,Insurance,Adult,3,1,1
+155,Apr 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,5,3,0
+156,Mar 2025,Baltimore County,Crisis stabilization,Insurance,Adult,3,1,1
+157,Apr 2025,Baltimore City,Outpatient / IOP,None,Adult,4,0,1
+158,Jul 2025,Montgomery,Crisis stabilization,Transportation,Adult,5,0,1
+159,Apr 2025,Baltimore City,Crisis stabilization,Insurance,Child / youth,2,0,1
+160,Jul 2026,Prince George's,Inpatient psychiatric,Insurance,Child / youth,2,4,0
+161,Jan 2026,Baltimore County,Crisis stabilization,Insurance,Adult,2,1,1
+162,May 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,2,1
+163,Jun 2026,Baltimore City,Outpatient / IOP,Housing,Adult,3,1,1
+164,Jan 2025,Montgomery,Outpatient / IOP,None,Child / youth,4,1,1
+165,Jul 2026,Anne Arundel,Outpatient / IOP,Insurance,Older adult,4,2,0
+166,Dec 2026,Prince George's,Inpatient psychiatric,None,Child / youth,2,4,0
+167,Feb 2026,Anne Arundel,Outpatient / IOP,None,Adult,2,3,1
+168,Nov 2026,Prince George's,Crisis stabilization,None,Older adult,3,2,1
+169,Dec 2026,Prince George's,Residential,Insurance,Child / youth,5,3,0
+170,Mar 2026,Prince George's,Residential,None,Child / youth,2,2,0
+171,Aug 2025,Baltimore City,Crisis stabilization,Transportation,Adult,3,0,1
+172,Jun 2025,Anne Arundel,Outpatient / IOP,None,Adult,6,2,1
+173,Sep 2025,Baltimore County,Crisis stabilization,Transportation,Adult,5,2,0
+174,Mar 2026,Montgomery,Residential,Insurance,Adult,1,0,1
+175,Jan 2026,Baltimore City,Residential,Transportation,Older adult,1,3,0
+176,Jun 2025,Montgomery,Outpatient / IOP,Insurance,Adult,6,1,1
+177,Aug 2026,Montgomery,Crisis stabilization,Housing,Child / youth,6,3,1
+178,Apr 2026,Other counties,Residential,None,Adult,3,1,1
+179,May 2026,Baltimore City,Outpatient / IOP,Insurance,Older adult,4,0,1
+180,Jan 2025,Baltimore County,Crisis stabilization,Housing,Adult,5,0,1
+181,Jul 2025,Montgomery,Outpatient / IOP,None,Adult,5,3,1
+182,Jun 2026,Other counties,Outpatient / IOP,None,Adult,1,2,1
+183,Aug 2025,Baltimore City,Crisis stabilization,None,Adult,4,0,1
+184,Oct 2026,Baltimore City,Crisis stabilization,None,Child / youth,3,2,1
+185,Sep 2025,Baltimore County,Inpatient psychiatric,Housing,Adult,4,2,0
+186,Aug 2026,Baltimore City,Inpatient psychiatric,None,Adult,1,3,0
+187,Oct 2025,Baltimore County,Crisis stabilization,Transportation,Adult,2,3,1
+188,Jun 2025,Montgomery,Crisis stabilization,Insurance,Child / youth,3,0,1
+189,Feb 2026,Prince George's,Outpatient / IOP,Housing,Adult,1,2,1
+190,Mar 2025,Prince George's,Residential,Insurance,Adult,1,3,1
+191,Aug 2025,Montgomery,Residential,None,Child / youth,1,5,1
+192,Dec 2026,Baltimore City,Residential,Insurance,Adult,2,1,1
+193,Oct 2026,Anne Arundel,Crisis stabilization,Insurance,Adult,4,0,1
+194,Dec 2025,Prince George's,Residential,Insurance,Older adult,5,2,0
+195,Mar 2026,Baltimore County,Outpatient / IOP,None,Older adult,5,5,1
+196,Jun 2026,Baltimore County,Crisis stabilization,None,Child / youth,4,1,1
+197,Apr 2025,Baltimore County,Inpatient psychiatric,Transportation,Adult,3,2,1
+198,Nov 2026,Baltimore City,Outpatient / IOP,None,Adult,4,1,1
+199,Nov 2026,Baltimore City,Outpatient / IOP,None,Child / youth,5,0,1
+200,Jul 2025,Other counties,Inpatient psychiatric,None,Older adult,6,2,1
+201,Nov 2026,Baltimore City,Crisis stabilization,None,Adult,4,2,1
+202,Dec 2026,Baltimore County,Outpatient / IOP,None,Adult,3,3,1
+203,Nov 2026,Prince George's,Inpatient psychiatric,Insurance,Older adult,2,4,1
+204,Sep 2025,Other counties,Residential,Housing,Adult,5,4,0
+205,May 2026,Baltimore County,Crisis stabilization,None,Child / youth,6,2,1
+206,Apr 2026,Baltimore City,Inpatient psychiatric,None,Adult,4,0,1
+207,Feb 2025,Prince George's,Inpatient psychiatric,Housing,Adult,3,2,1
+208,Jul 2026,Baltimore County,Residential,None,Child / youth,4,6,0
+209,Mar 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,2,6,1
+210,Feb 2026,Baltimore County,Residential,Insurance,Older adult,3,2,1
+211,Jun 2026,Baltimore County,Outpatient / IOP,Transportation,Adult,4,3,1
+212,May 2026,Anne Arundel,Outpatient / IOP,None,Adult,2,3,0
+213,Oct 2026,Baltimore County,Inpatient psychiatric,Insurance,Adult,3,4,1
+214,Oct 2026,Prince George's,Outpatient / IOP,None,Older adult,3,4,1
+215,Jul 2026,Baltimore City,Outpatient / IOP,Housing,Adult,3,1,1
+216,Nov 2026,Baltimore City,Crisis stabilization,Housing,Adult,6,3,0
+217,Dec 2026,Baltimore City,Crisis stabilization,Transportation,Adult,2,3,1
+218,Oct 2025,Anne Arundel,Crisis stabilization,Insurance,Adult,4,1,1
+219,Jul 2026,Baltimore County,Outpatient / IOP,None,Older adult,5,2,1
+220,Jan 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,0,0
+221,Dec 2026,Anne Arundel,Crisis stabilization,None,Adult,6,5,1
+222,Nov 2025,Baltimore County,Residential,None,Older adult,4,0,1
+223,Oct 2026,Prince George's,Residential,None,Adult,2,5,0
+224,Sep 2026,Baltimore County,Outpatient / IOP,None,Adult,5,5,0
+225,Oct 2025,Baltimore City,Residential,Insurance,Adult,3,3,1
+226,Jan 2025,Prince George's,Crisis stabilization,Transportation,Adult,4,3,1
+227,Nov 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,3,0
+228,Jun 2026,Montgomery,Inpatient psychiatric,Insurance,Adult,3,5,0
+229,Feb 2025,Baltimore City,Outpatient / IOP,None,Adult,2,1,1
+230,Jul 2025,Baltimore County,Residential,None,Adult,4,1,1
+231,Apr 2025,Other counties,Outpatient / IOP,None,Adult,1,4,1
+232,Jun 2026,Anne Arundel,Outpatient / IOP,Insurance,Adult,6,0,0
+233,Mar 2026,Baltimore County,Inpatient psychiatric,None,Adult,3,2,0
+234,Nov 2025,Baltimore County,Outpatient / IOP,None,Adult,1,5,0
+235,Jul 2026,Montgomery,Outpatient / IOP,None,Older adult,5,4,0
+236,Jul 2026,Anne Arundel,Crisis stabilization,None,Adult,2,2,1
+237,Apr 2026,Montgomery,Residential,None,Older adult,1,2,0
+238,Apr 2026,Montgomery,Outpatient / IOP,Transportation,Adult,2,2,1
+239,Oct 2025,Baltimore County,Residential,Housing,Adult,2,5,1
+240,Apr 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,3,4,1
+241,Nov 2026,Baltimore City,Outpatient / IOP,None,Adult,2,0,1
+242,May 2025,Prince George's,Inpatient psychiatric,None,Adult,7,0,1
+243,Nov 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,2,2,1
+244,Jan 2026,Prince George's,Inpatient psychiatric,None,Child / youth,2,4,1
+245,Jan 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,6,3,0
+246,Jul 2026,Baltimore County,Outpatient / IOP,None,Adult,1,3,1
+247,Nov 2026,Baltimore City,Outpatient / IOP,Housing,Older adult,2,1,1
+248,May 2026,Prince George's,Residential,Housing,Adult,4,3,1
+249,Oct 2025,Prince George's,Residential,Insurance,Older adult,5,1,0
+250,Apr 2026,Montgomery,Crisis stabilization,None,Adult,3,0,0
+251,Mar 2025,Baltimore City,Outpatient / IOP,None,Adult,2,4,1
+252,Nov 2025,Baltimore City,Inpatient psychiatric,None,Adult,1,2,0
+253,May 2026,Baltimore City,Crisis stabilization,None,Adult,2,2,0
+254,Dec 2026,Baltimore City,Crisis stabilization,None,Child / youth,4,4,1
+255,Sep 2026,Prince George's,Crisis stabilization,None,Adult,3,4,1
+256,Dec 2026,Anne Arundel,Outpatient / IOP,Housing,Adult,3,2,1
+257,Sep 2026,Other counties,Residential,Insurance,Older adult,3,3,0
+258,Jun 2025,Baltimore County,Crisis stabilization,None,Adult,3,6,1
+259,Jan 2026,Prince George's,Inpatient psychiatric,Housing,Adult,2,4,0
+260,Sep 2025,Prince George's,Outpatient / IOP,None,Adult,4,4,0
+261,Dec 2025,Prince George's,Inpatient psychiatric,None,Older adult,6,4,0
+262,Feb 2026,Prince George's,Residential,None,Child / youth,1,3,0
+263,Mar 2026,Baltimore City,Outpatient / IOP,Housing,Adult,2,6,0
+264,Jan 2025,Baltimore City,Outpatient / IOP,None,Adult,3,3,0
+265,Sep 2025,Other counties,Residential,None,Older adult,5,9,0
+266,Mar 2026,Baltimore City,Inpatient psychiatric,Housing,Child / youth,4,4,0
+267,Aug 2026,Other counties,Outpatient / IOP,Housing,Adult,2,0,1
+268,Nov 2025,Prince George's,Crisis stabilization,None,Adult,4,5,0
+269,May 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,2,4,1
+270,Mar 2026,Prince George's,Outpatient / IOP,None,Adult,3,2,1
+271,Aug 2025,Baltimore County,Residential,Transportation,Older adult,4,4,1
+272,May 2025,Montgomery,Outpatient / IOP,Housing,Adult,5,5,1
+273,Dec 2025,Baltimore County,Residential,None,Adult,1,5,0
+274,Dec 2026,Prince George's,Crisis stabilization,None,Adult,6,3,1
+275,Oct 2025,Anne Arundel,Inpatient psychiatric,None,Adult,3,5,0
+276,Mar 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,4,2,1
+277,Jul 2026,Baltimore City,Crisis stabilization,None,Older adult,1,7,0
+278,Oct 2026,Anne Arundel,Inpatient psychiatric,None,Adult,1,3,1
+279,Nov 2026,Montgomery,Residential,Transportation,Adult,2,3,1
+280,Aug 2025,Baltimore City,Outpatient / IOP,Transportation,Adult,3,4,0
+281,Jun 2026,Baltimore County,Inpatient psychiatric,None,Adult,2,4,1
+282,Oct 2026,Prince George's,Outpatient / IOP,None,Adult,2,3,1
+283,Mar 2026,Other counties,Residential,None,Adult,3,6,1
+284,Nov 2026,Baltimore County,Residential,Housing,Adult,4,2,0
+285,May 2026,Montgomery,Residential,Transportation,Older adult,2,2,1
+286,Sep 2025,Baltimore City,Residential,None,Adult,2,0,1
+287,Apr 2026,Baltimore County,Inpatient psychiatric,None,Adult,1,3,1
+288,Nov 2025,Baltimore County,Crisis stabilization,None,Adult,3,2,1
+289,Apr 2025,Prince George's,Inpatient psychiatric,None,Adult,1,0,1
+290,Aug 2026,Montgomery,Inpatient psychiatric,None,Adult,3,3,1
+291,Jan 2026,Montgomery,Inpatient psychiatric,Insurance,Adult,4,5,0
+292,Oct 2025,Montgomery,Inpatient psychiatric,None,Adult,2,5,1
+293,Dec 2025,Montgomery,Crisis stabilization,Transportation,Adult,3,1,1
+294,Jun 2025,Prince George's,Inpatient psychiatric,Housing,Adult,5,0,1
+295,Feb 2025,Baltimore County,Outpatient / IOP,None,Adult,4,3,1
+296,May 2025,Baltimore City,Outpatient / IOP,None,Adult,4,6,1
+297,Jul 2025,Baltimore County,Residential,Housing,Adult,1,2,0
+298,Mar 2025,Baltimore County,Outpatient / IOP,Insurance,Child / youth,5,5,0
+299,Sep 2025,Montgomery,Outpatient / IOP,Insurance,Older adult,4,1,1
+300,Jan 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,3,0
+301,Mar 2025,Baltimore County,Residential,None,Child / youth,5,1,1
+302,Mar 2026,Prince George's,Outpatient / IOP,None,Older adult,2,1,1
+303,Mar 2025,Baltimore County,Outpatient / IOP,None,Older adult,2,3,0
+304,Dec 2026,Baltimore City,Residential,Transportation,Older adult,3,3,0
+305,Jul 2025,Prince George's,Outpatient / IOP,None,Adult,1,1,1
+306,Apr 2026,Baltimore City,Crisis stabilization,Insurance,Adult,2,6,1
+307,Jun 2025,Prince George's,Residential,Insurance,Adult,1,2,1
+308,Feb 2025,Baltimore County,Outpatient / IOP,Housing,Child / youth,3,2,1
+309,Aug 2026,Prince George's,Crisis stabilization,None,Child / youth,7,6,1
+310,Jul 2026,Baltimore City,Crisis stabilization,Insurance,Older adult,2,1,1
+311,Oct 2025,Baltimore County,Crisis stabilization,Insurance,Adult,3,3,0
+312,Jul 2025,Prince George's,Outpatient / IOP,Insurance,Adult,1,2,0
+313,May 2025,Baltimore City,Inpatient psychiatric,None,Child / youth,1,2,1
+314,Oct 2025,Prince George's,Crisis stabilization,None,Child / youth,3,5,0
+315,Oct 2025,Baltimore City,Crisis stabilization,None,Adult,3,4,1
+316,May 2026,Anne Arundel,Inpatient psychiatric,None,Child / youth,1,2,1
+317,Apr 2026,Baltimore City,Crisis stabilization,Housing,Adult,2,3,0
+318,Jul 2025,Baltimore County,Inpatient psychiatric,None,Adult,1,4,1
+319,Jun 2026,Baltimore County,Inpatient psychiatric,Insurance,Older adult,5,0,1
+320,Oct 2025,Baltimore City,Outpatient / IOP,None,Adult,3,4,0
+321,Jul 2026,Prince George's,Inpatient psychiatric,None,Adult,3,0,1
+322,Jun 2026,Baltimore County,Crisis stabilization,None,Adult,2,3,1
+323,Aug 2025,Other counties,Outpatient / IOP,None,Adult,2,0,1
+324,Oct 2025,Montgomery,Inpatient psychiatric,Insurance,Adult,3,3,1
+325,Oct 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,1,3,1
+326,Feb 2025,Baltimore County,Inpatient psychiatric,None,Child / youth,4,4,1
+327,Jul 2026,Baltimore City,Outpatient / IOP,Housing,Adult,5,0,1
+328,Sep 2026,Anne Arundel,Inpatient psychiatric,None,Child / youth,7,2,1
+329,Mar 2025,Baltimore County,Inpatient psychiatric,None,Older adult,3,4,0
+330,Feb 2026,Prince George's,Crisis stabilization,Housing,Older adult,4,6,0
+331,Sep 2026,Baltimore City,Inpatient psychiatric,Transportation,Adult,3,1,0
+332,Mar 2026,Other counties,Outpatient / IOP,None,Older adult,2,2,0
+333,Mar 2025,Prince George's,Inpatient psychiatric,Transportation,Adult,3,1,1
+334,Mar 2026,Montgomery,Inpatient psychiatric,Housing,Older adult,1,2,0
+335,Jun 2025,Prince George's,Residential,Transportation,Adult,4,5,1
+336,Jan 2025,Montgomery,Outpatient / IOP,Housing,Adult,1,3,1
+337,Nov 2026,Baltimore City,Outpatient / IOP,None,Adult,4,2,1
+338,Jun 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,1,1,1
+339,Apr 2026,Prince George's,Outpatient / IOP,None,Adult,8,2,1
+340,May 2025,Baltimore City,Residential,Housing,Child / youth,3,1,0
+341,Dec 2025,Baltimore County,Residential,Housing,Adult,3,3,1
+342,Mar 2025,Prince George's,Residential,Insurance,Adult,3,5,1
+343,Mar 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,5,0,1
+344,May 2025,Other counties,Inpatient psychiatric,Housing,Adult,2,0,0
+345,Sep 2025,Other counties,Inpatient psychiatric,Insurance,Child / youth,3,0,0
+346,Jun 2026,Baltimore City,Inpatient psychiatric,Insurance,Child / youth,3,0,1
+347,Aug 2025,Baltimore City,Outpatient / IOP,None,Older adult,5,3,1
+348,Dec 2025,Montgomery,Outpatient / IOP,None,Adult,4,7,1
+349,Dec 2026,Prince George's,Crisis stabilization,None,Adult,5,2,1
+350,Apr 2026,Montgomery,Inpatient psychiatric,None,Older adult,3,0,1
+351,May 2025,Prince George's,Residential,Insurance,Child / youth,2,3,0
+352,Jul 2025,Montgomery,Outpatient / IOP,Transportation,Adult,3,3,1
+353,Aug 2025,Montgomery,Inpatient psychiatric,Housing,Adult,1,3,1
+354,Nov 2026,Baltimore City,Crisis stabilization,None,Adult,1,6,0
+355,Jul 2026,Baltimore County,Crisis stabilization,Housing,Adult,3,1,1
+356,May 2025,Baltimore County,Crisis stabilization,Insurance,Adult,5,4,0
+357,Jun 2025,Montgomery,Residential,None,Adult,4,3,1
+358,Jun 2026,Prince George's,Crisis stabilization,None,Adult,4,5,1
+359,Jan 2026,Prince George's,Inpatient psychiatric,None,Adult,4,3,1
+360,Jul 2026,Prince George's,Residential,Transportation,Adult,5,1,1
+361,Aug 2026,Other counties,Residential,None,Child / youth,5,0,1
+362,Apr 2026,Baltimore City,Crisis stabilization,Insurance,Older adult,2,3,1
+363,Aug 2026,Baltimore City,Outpatient / IOP,Transportation,Older adult,3,3,1
+364,Jun 2025,Montgomery,Outpatient / IOP,None,Child / youth,3,1,1
+365,Jun 2026,Montgomery,Residential,Housing,Adult,5,0,1
+366,Jan 2026,Other counties,Crisis stabilization,None,Child / youth,1,0,1
+367,Oct 2025,Other counties,Inpatient psychiatric,None,Adult,4,4,0
+368,Jan 2025,Prince George's,Residential,None,Child / youth,3,4,0
+369,Mar 2025,Prince George's,Outpatient / IOP,Transportation,Adult,2,5,0
+370,Dec 2026,Anne Arundel,Outpatient / IOP,None,Child / youth,3,2,1
+371,Jun 2025,Baltimore City,Inpatient psychiatric,None,Adult,1,0,0
+372,Jul 2025,Montgomery,Outpatient / IOP,None,Adult,1,3,0
+373,Feb 2025,Prince George's,Residential,None,Adult,3,4,0
+374,Jan 2025,Baltimore City,Outpatient / IOP,None,Adult,4,2,1
+375,Nov 2026,Montgomery,Inpatient psychiatric,Insurance,Older adult,5,0,1
+376,Oct 2025,Montgomery,Residential,None,Child / youth,4,4,0
+377,Nov 2025,Montgomery,Crisis stabilization,None,Adult,1,6,0
+378,Feb 2026,Prince George's,Inpatient psychiatric,None,Child / youth,2,4,0
+379,Feb 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,3,1,1
+380,Jan 2026,Prince George's,Outpatient / IOP,None,Adult,2,1,1
+381,Jan 2025,Other counties,Outpatient / IOP,None,Older adult,3,2,0
+382,Apr 2026,Other counties,Inpatient psychiatric,Insurance,Older adult,2,0,0
+383,Apr 2025,Anne Arundel,Inpatient psychiatric,Insurance,Child / youth,1,0,1
+384,Oct 2025,Montgomery,Outpatient / IOP,None,Older adult,3,2,0
+385,Aug 2025,Montgomery,Residential,None,Adult,5,7,0
+386,May 2026,Prince George's,Inpatient psychiatric,None,Adult,2,4,0
+387,Oct 2026,Anne Arundel,Crisis stabilization,None,Adult,2,0,1
+388,Jul 2026,Baltimore County,Inpatient psychiatric,None,Adult,3,6,0
+389,Jul 2026,Baltimore City,Inpatient psychiatric,None,Adult,5,6,1
+390,Nov 2026,Prince George's,Inpatient psychiatric,Housing,Adult,3,5,0
+391,Oct 2025,Montgomery,Outpatient / IOP,None,Child / youth,1,2,1
+392,Mar 2025,Baltimore City,Crisis stabilization,None,Adult,2,0,0
+393,Jul 2025,Prince George's,Crisis stabilization,Transportation,Adult,6,4,1
+394,Sep 2026,Montgomery,Crisis stabilization,Transportation,Adult,3,3,0
+395,Oct 2026,Baltimore County,Outpatient / IOP,None,Adult,3,3,1
+396,Dec 2025,Prince George's,Residential,Transportation,Adult,3,0,0
+397,Feb 2025,Montgomery,Outpatient / IOP,None,Older adult,3,2,1
+398,Mar 2025,Baltimore City,Outpatient / IOP,None,Older adult,2,2,1
+399,Feb 2026,Baltimore County,Inpatient psychiatric,Insurance,Adult,5,1,1
+400,Sep 2026,Baltimore City,Residential,None,Adult,5,5,1
+401,Dec 2025,Anne Arundel,Outpatient / IOP,None,Adult,2,2,1
+402,Nov 2026,Other counties,Crisis stabilization,None,Adult,3,3,1
+403,Oct 2025,Baltimore County,Crisis stabilization,None,Adult,2,5,1
+404,Apr 2025,Montgomery,Outpatient / IOP,None,Adult,5,0,1
+405,Dec 2026,Prince George's,Inpatient psychiatric,None,Child / youth,5,2,0
+406,May 2025,Montgomery,Outpatient / IOP,Insurance,Child / youth,5,0,1
+407,Apr 2025,Other counties,Outpatient / IOP,None,Adult,2,2,1
+408,Dec 2026,Baltimore City,Outpatient / IOP,Transportation,Older adult,4,3,1
+409,Oct 2026,Other counties,Outpatient / IOP,Insurance,Adult,1,3,0
+410,Oct 2026,Other counties,Residential,None,Adult,4,0,0
+411,Apr 2026,Baltimore County,Inpatient psychiatric,None,Older adult,3,1,0
+412,Jul 2026,Baltimore City,Inpatient psychiatric,None,Older adult,2,1,0
+413,Jan 2026,Anne Arundel,Residential,Insurance,Adult,2,6,1
+414,Jan 2026,Other counties,Crisis stabilization,Insurance,Child / youth,1,6,0
+415,Sep 2025,Other counties,Crisis stabilization,None,Adult,2,5,1
+416,Sep 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,5,2,1
+417,May 2026,Prince George's,Inpatient psychiatric,Housing,Child / youth,1,5,1
+418,Mar 2026,Baltimore County,Crisis stabilization,None,Child / youth,3,4,1
+419,Feb 2026,Baltimore County,Outpatient / IOP,None,Child / youth,5,0,1
+420,May 2026,Other counties,Outpatient / IOP,None,Older adult,1,4,0
+421,Sep 2026,Anne Arundel,Outpatient / IOP,None,Older adult,6,3,1
+422,Jan 2026,Montgomery,Residential,Transportation,Older adult,2,2,0
+423,Mar 2026,Anne Arundel,Crisis stabilization,Insurance,Adult,2,4,1
+424,Dec 2026,Baltimore City,Crisis stabilization,Insurance,Adult,2,1,1
+425,Apr 2026,Other counties,Crisis stabilization,None,Adult,6,3,1
+426,Jan 2026,Baltimore City,Crisis stabilization,Insurance,Older adult,1,2,0
+427,Jan 2026,Baltimore County,Residential,None,Adult,4,0,0
+428,Nov 2025,Baltimore County,Crisis stabilization,Housing,Child / youth,2,2,0
+429,Nov 2026,Baltimore City,Residential,None,Adult,1,5,1
+430,May 2025,Anne Arundel,Outpatient / IOP,None,Older adult,2,5,1
+431,Jul 2025,Prince George's,Residential,None,Adult,2,0,0
+432,Oct 2026,Prince George's,Residential,None,Older adult,4,1,1
+433,Mar 2026,Other counties,Outpatient / IOP,None,Adult,1,2,1
+434,Dec 2025,Other counties,Residential,None,Older adult,5,4,0
+435,Sep 2026,Baltimore City,Inpatient psychiatric,Insurance,Older adult,1,3,0
+436,Mar 2026,Other counties,Outpatient / IOP,Housing,Adult,4,3,0
+437,Dec 2025,Baltimore City,Outpatient / IOP,None,Older adult,1,0,1
+438,Dec 2026,Baltimore City,Residential,Transportation,Older adult,6,3,0
+439,Jun 2026,Prince George's,Outpatient / IOP,Insurance,Adult,3,4,1
+440,Sep 2026,Baltimore City,Inpatient psychiatric,None,Adult,3,4,0
+441,Jan 2025,Prince George's,Outpatient / IOP,Insurance,Adult,5,3,1
+442,Jan 2025,Baltimore City,Residential,None,Adult,6,3,1
+443,Oct 2026,Baltimore City,Outpatient / IOP,Housing,Adult,1,5,0
+444,Mar 2025,Anne Arundel,Inpatient psychiatric,Insurance,Adult,2,2,0
+445,Oct 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,2,1,1
+446,Feb 2026,Anne Arundel,Inpatient psychiatric,Transportation,Child / youth,4,6,0
+447,May 2025,Baltimore City,Crisis stabilization,Transportation,Adult,1,0,1
+448,Jul 2025,Baltimore City,Crisis stabilization,None,Adult,4,6,1
+449,Dec 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,1,5,0
+450,Nov 2025,Prince George's,Crisis stabilization,Housing,Adult,2,3,1
+451,Feb 2025,Baltimore City,Outpatient / IOP,None,Adult,1,3,0
+452,Jan 2025,Prince George's,Crisis stabilization,None,Child / youth,3,5,1
+453,May 2025,Prince George's,Crisis stabilization,Insurance,Adult,2,4,1
+454,Jul 2026,Prince George's,Residential,Transportation,Child / youth,2,2,1
+455,Aug 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,2,3,1
+456,Aug 2026,Baltimore County,Inpatient psychiatric,Housing,Older adult,2,3,0
+457,Apr 2026,Montgomery,Crisis stabilization,Housing,Adult,3,4,1
+458,Sep 2025,Baltimore County,Outpatient / IOP,None,Adult,3,0,1
+459,Oct 2025,Baltimore County,Outpatient / IOP,None,Adult,3,2,0
+460,May 2026,Baltimore County,Crisis stabilization,None,Adult,1,2,0
+461,Aug 2026,Baltimore County,Outpatient / IOP,Insurance,Adult,3,1,1
+462,Jan 2025,Prince George's,Outpatient / IOP,None,Adult,3,3,0
+463,Sep 2026,Anne Arundel,Inpatient psychiatric,Transportation,Adult,4,1,1
+464,Sep 2025,Prince George's,Outpatient / IOP,None,Older adult,4,2,1
+465,Mar 2026,Prince George's,Inpatient psychiatric,None,Adult,6,3,1
+466,Jun 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,2,2,1
+467,May 2025,Baltimore County,Crisis stabilization,Insurance,Adult,3,2,1
+468,Jun 2025,Baltimore City,Crisis stabilization,Housing,Adult,5,1,1
+469,Feb 2025,Montgomery,Inpatient psychiatric,None,Adult,2,1,1
+470,Oct 2025,Prince George's,Inpatient psychiatric,None,Adult,2,3,1
+471,Oct 2026,Montgomery,Inpatient psychiatric,Transportation,Adult,1,5,0
+472,Jan 2025,Prince George's,Residential,Transportation,Child / youth,2,1,0
+473,Feb 2026,Prince George's,Crisis stabilization,None,Older adult,2,3,0
+474,Aug 2026,Prince George's,Outpatient / IOP,Transportation,Child / youth,4,6,0
+475,Dec 2026,Prince George's,Crisis stabilization,Housing,Adult,2,0,1
+476,Aug 2025,Montgomery,Inpatient psychiatric,Insurance,Adult,2,6,0
+477,Jun 2026,Montgomery,Crisis stabilization,Transportation,Adult,1,4,1
+478,Nov 2025,Montgomery,Inpatient psychiatric,None,Adult,4,2,1
+479,May 2026,Baltimore County,Residential,None,Child / youth,3,0,1
+480,Jul 2025,Other counties,Crisis stabilization,Insurance,Child / youth,3,1,1
+481,May 2025,Other counties,Residential,None,Adult,1,3,0
+482,Oct 2025,Baltimore County,Inpatient psychiatric,None,Adult,4,2,1
+483,Oct 2026,Baltimore County,Inpatient psychiatric,Housing,Older adult,1,0,0
+484,Sep 2026,Anne Arundel,Outpatient / IOP,Transportation,Child / youth,4,5,1
+485,Nov 2025,Baltimore County,Crisis stabilization,Transportation,Adult,4,1,1
+486,Sep 2026,Baltimore City,Outpatient / IOP,None,Adult,5,4,1
+487,Oct 2026,Baltimore County,Residential,Housing,Adult,1,2,0
+488,Aug 2026,Prince George's,Residential,Housing,Child / youth,2,3,1
+489,Aug 2025,Anne Arundel,Crisis stabilization,None,Adult,2,2,0
+490,Oct 2026,Montgomery,Outpatient / IOP,None,Adult,4,5,1
+491,Feb 2025,Montgomery,Outpatient / IOP,None,Adult,2,3,1
+492,May 2025,Prince George's,Crisis stabilization,Transportation,Adult,6,2,1
+493,Dec 2026,Prince George's,Residential,Housing,Adult,3,3,1
+494,Dec 2026,Baltimore City,Crisis stabilization,None,Child / youth,1,5,0
+495,Dec 2026,Montgomery,Residential,Housing,Child / youth,5,4,1
+496,Aug 2026,Prince George's,Outpatient / IOP,Insurance,Child / youth,3,3,1
+497,Mar 2026,Prince George's,Outpatient / IOP,None,Adult,1,3,0
+498,Mar 2025,Prince George's,Residential,None,Child / youth,3,0,1
+499,Jul 2025,Baltimore County,Outpatient / IOP,None,Child / youth,3,4,1
+500,Jul 2026,Anne Arundel,Residential,None,Adult,2,4,1
+501,Jul 2025,Prince George's,Crisis stabilization,Transportation,Adult,3,1,0
+502,Dec 2025,Baltimore City,Outpatient / IOP,None,Older adult,1,3,0
+503,Jul 2026,Baltimore City,Outpatient / IOP,Insurance,Child / youth,1,2,0
+504,Jan 2026,Other counties,Residential,Housing,Adult,4,0,1
+505,Sep 2025,Baltimore County,Crisis stabilization,Insurance,Adult,1,4,1
+506,Jan 2025,Baltimore City,Crisis stabilization,Housing,Child / youth,3,2,0
+507,Dec 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,4,5,0
+508,Apr 2026,Baltimore County,Outpatient / IOP,Insurance,Adult,4,3,1
+509,Jun 2026,Prince George's,Outpatient / IOP,Insurance,Older adult,3,0,1
+510,Jan 2025,Prince George's,Residential,Housing,Adult,1,3,1
+511,Apr 2026,Montgomery,Inpatient psychiatric,None,Older adult,5,7,0
+512,May 2026,Baltimore County,Outpatient / IOP,None,Adult,2,4,1
+513,Aug 2025,Prince George's,Outpatient / IOP,None,Older adult,4,1,1
+514,Jan 2026,Montgomery,Outpatient / IOP,Housing,Older adult,3,3,1
+515,Oct 2026,Baltimore City,Outpatient / IOP,None,Adult,2,2,1
+516,Sep 2025,Prince George's,Residential,None,Adult,4,1,1
+517,Jun 2025,Prince George's,Crisis stabilization,None,Adult,3,2,1
+518,May 2026,Baltimore County,Inpatient psychiatric,None,Adult,3,2,1
+519,Apr 2025,Baltimore County,Residential,Housing,Child / youth,5,2,0
+520,Jun 2026,Montgomery,Outpatient / IOP,Insurance,Older adult,1,0,1
+521,Oct 2026,Baltimore County,Outpatient / IOP,Housing,Adult,4,3,0
+522,Feb 2026,Prince George's,Outpatient / IOP,Housing,Adult,4,3,1
+523,Jul 2025,Other counties,Outpatient / IOP,None,Adult,3,3,1
+524,Feb 2026,Baltimore County,Inpatient psychiatric,Transportation,Older adult,2,5,0
+525,Aug 2026,Montgomery,Outpatient / IOP,Housing,Adult,4,1,1
+526,Jun 2026,Prince George's,Outpatient / IOP,Insurance,Adult,4,6,1
+527,Oct 2026,Anne Arundel,Outpatient / IOP,None,Adult,4,2,1
+528,Nov 2026,Montgomery,Residential,Insurance,Adult,2,2,1
+529,Oct 2025,Baltimore City,Outpatient / IOP,None,Adult,3,5,1
+530,Apr 2026,Other counties,Crisis stabilization,Insurance,Child / youth,4,4,0
+531,Jun 2026,Other counties,Residential,Housing,Older adult,4,0,0
+532,Jun 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,4,0
+533,Nov 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,4,4,1
+534,Jun 2025,Baltimore City,Crisis stabilization,Transportation,Adult,3,4,1
+535,Sep 2026,Montgomery,Outpatient / IOP,Insurance,Older adult,4,0,1
+536,Nov 2026,Montgomery,Outpatient / IOP,Transportation,Adult,1,3,1
+537,Nov 2026,Baltimore County,Residential,Housing,Child / youth,3,4,0
+538,Aug 2026,Prince George's,Crisis stabilization,Insurance,Adult,1,1,0
+539,Jul 2026,Montgomery,Crisis stabilization,Transportation,Adult,3,4,1
+540,Aug 2025,Baltimore City,Outpatient / IOP,None,Older adult,3,0,1
+541,Dec 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,6,0
+542,May 2026,Montgomery,Inpatient psychiatric,None,Older adult,5,6,0
+543,Sep 2026,Anne Arundel,Outpatient / IOP,None,Adult,6,5,1
+544,Jul 2026,Anne Arundel,Outpatient / IOP,None,Child / youth,1,2,1
+545,Apr 2026,Prince George's,Outpatient / IOP,Housing,Adult,2,0,1
+546,Sep 2026,Montgomery,Crisis stabilization,Housing,Adult,5,6,1
+547,Feb 2026,Baltimore County,Outpatient / IOP,None,Older adult,3,4,1
+548,Jun 2026,Montgomery,Outpatient / IOP,None,Adult,2,2,0
+549,Jun 2026,Baltimore County,Crisis stabilization,None,Adult,3,0,0
+550,Jul 2025,Baltimore City,Crisis stabilization,None,Adult,2,1,1
+551,Feb 2025,Prince George's,Crisis stabilization,Housing,Older adult,2,3,0
+552,Sep 2026,Anne Arundel,Crisis stabilization,Housing,Adult,2,5,0
+553,Mar 2025,Baltimore County,Outpatient / IOP,None,Adult,6,3,0
+554,May 2026,Anne Arundel,Residential,None,Adult,4,6,1
+555,Feb 2025,Baltimore City,Residential,Insurance,Older adult,6,1,0
+556,Sep 2026,Montgomery,Inpatient psychiatric,None,Adult,2,5,0
+557,Jun 2026,Montgomery,Outpatient / IOP,None,Adult,2,2,1
+558,Jun 2025,Other counties,Crisis stabilization,None,Child / youth,1,0,1
+559,Sep 2025,Baltimore City,Residential,None,Child / youth,5,4,0
+560,Aug 2026,Baltimore County,Outpatient / IOP,None,Child / youth,3,5,0
+561,Jul 2026,Baltimore City,Outpatient / IOP,Insurance,Child / youth,3,1,1
+562,Jun 2026,Prince George's,Inpatient psychiatric,None,Adult,2,2,1
+563,Mar 2026,Baltimore City,Outpatient / IOP,None,Adult,2,2,1
+564,Aug 2025,Prince George's,Outpatient / IOP,None,Adult,4,2,1
+565,Jan 2026,Baltimore City,Crisis stabilization,Transportation,Child / youth,4,1,1
+566,Jul 2026,Montgomery,Residential,None,Child / youth,1,5,0
+567,Nov 2026,Baltimore City,Crisis stabilization,None,Adult,5,2,1
+568,Mar 2025,Baltimore City,Residential,None,Adult,1,2,0
+569,Jul 2025,Prince George's,Inpatient psychiatric,None,Adult,4,3,1
+570,Feb 2025,Prince George's,Outpatient / IOP,None,Adult,1,2,0
+571,Feb 2026,Baltimore City,Inpatient psychiatric,None,Child / youth,2,0,0
+572,Aug 2026,Baltimore County,Crisis stabilization,None,Adult,4,5,1
+573,Feb 2026,Baltimore City,Inpatient psychiatric,Transportation,Adult,2,4,0
+574,Jan 2025,Other counties,Crisis stabilization,None,Adult,5,4,1
+575,Sep 2025,Other counties,Residential,Insurance,Older adult,3,3,0
+576,Jul 2025,Other counties,Outpatient / IOP,Insurance,Adult,3,0,1
+577,Sep 2026,Baltimore City,Crisis stabilization,Insurance,Adult,2,4,0
+578,Jan 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,4,0,0
+579,Sep 2026,Baltimore City,Crisis stabilization,None,Child / youth,3,3,0
+580,Sep 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,1,2,1
+581,Jun 2026,Prince George's,Inpatient psychiatric,None,Adult,2,1,1
+582,Jul 2025,Other counties,Crisis stabilization,None,Adult,5,0,1
+583,Apr 2026,Prince George's,Residential,None,Older adult,5,2,0
+584,Jun 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,5,0,1
+585,Jul 2025,Anne Arundel,Outpatient / IOP,None,Adult,3,3,1
+586,Jul 2026,Baltimore County,Inpatient psychiatric,Insurance,Child / youth,4,3,0
+587,Feb 2025,Montgomery,Inpatient psychiatric,Insurance,Adult,6,4,1
+588,Jul 2026,Montgomery,Crisis stabilization,Housing,Older adult,2,4,1
+589,Dec 2026,Prince George's,Outpatient / IOP,Insurance,Child / youth,1,2,0
+590,May 2025,Prince George's,Outpatient / IOP,None,Child / youth,2,4,0
+591,Jun 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,4,2,0
+592,Jan 2025,Other counties,Outpatient / IOP,Housing,Adult,4,2,1
+593,Jun 2025,Baltimore County,Outpatient / IOP,Housing,Adult,3,0,1
+594,Oct 2025,Baltimore County,Crisis stabilization,Transportation,Older adult,3,0,0
+595,Nov 2026,Prince George's,Crisis stabilization,Housing,Older adult,7,3,1
+596,Sep 2025,Montgomery,Inpatient psychiatric,None,Child / youth,3,0,0
+597,May 2025,Baltimore City,Crisis stabilization,Insurance,Adult,2,4,1
+598,Jun 2025,Anne Arundel,Outpatient / IOP,None,Child / youth,3,2,1
+599,Oct 2025,Other counties,Inpatient psychiatric,None,Adult,4,3,0
+600,Sep 2026,Other counties,Residential,None,Older adult,4,5,0
+601,Feb 2026,Prince George's,Inpatient psychiatric,None,Adult,4,7,1
+602,Jul 2026,Baltimore County,Crisis stabilization,None,Adult,3,3,1
+603,Feb 2025,Montgomery,Outpatient / IOP,None,Older adult,2,1,1
+604,May 2026,Montgomery,Inpatient psychiatric,None,Adult,4,0,1
+605,Mar 2026,Prince George's,Outpatient / IOP,Insurance,Adult,4,3,1
+606,May 2026,Baltimore County,Crisis stabilization,Insurance,Adult,4,0,1
+607,Jun 2026,Baltimore City,Crisis stabilization,Insurance,Child / youth,1,5,0
+608,Apr 2026,Other counties,Crisis stabilization,None,Adult,6,4,1
+609,Feb 2026,Montgomery,Inpatient psychiatric,None,Adult,2,1,1
+610,May 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,1,1
+611,Dec 2025,Other counties,Inpatient psychiatric,Insurance,Adult,4,3,1
+612,Jun 2025,Prince George's,Crisis stabilization,None,Child / youth,2,4,1
+613,Jun 2026,Baltimore County,Crisis stabilization,Housing,Adult,1,5,0
+614,Nov 2025,Baltimore City,Outpatient / IOP,Housing,Child / youth,2,4,0
+615,Mar 2026,Baltimore County,Residential,Housing,Child / youth,5,5,0
+616,Nov 2025,Prince George's,Crisis stabilization,None,Adult,6,2,1
+617,Nov 2025,Baltimore City,Residential,None,Older adult,4,3,1
+618,Aug 2025,Baltimore County,Residential,None,Older adult,4,0,1
+619,Feb 2025,Montgomery,Outpatient / IOP,None,Adult,4,0,1
+620,Jan 2025,Baltimore City,Outpatient / IOP,Housing,Adult,1,1,1
+621,Mar 2026,Baltimore County,Outpatient / IOP,None,Child / youth,5,5,1
+622,Oct 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,3,2,0
+623,Sep 2025,Anne Arundel,Residential,Housing,Adult,4,2,1
+624,Dec 2026,Montgomery,Inpatient psychiatric,Insurance,Adult,5,1,0
+625,Dec 2025,Prince George's,Inpatient psychiatric,Housing,Child / youth,2,2,0
+626,Feb 2025,Other counties,Outpatient / IOP,None,Adult,2,2,1
+627,Apr 2026,Baltimore County,Crisis stabilization,Insurance,Adult,4,3,1
+628,Jan 2025,Montgomery,Inpatient psychiatric,None,Child / youth,4,0,1
+629,Jul 2026,Montgomery,Residential,Insurance,Adult,3,1,0
+630,Mar 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,1,0,0
+631,Jun 2025,Baltimore County,Crisis stabilization,Insurance,Adult,4,5,1
+632,May 2025,Anne Arundel,Crisis stabilization,Housing,Child / youth,5,5,0
+633,May 2025,Baltimore County,Crisis stabilization,None,Child / youth,3,1,0
+634,May 2026,Montgomery,Residential,None,Child / youth,4,0,1
+635,Nov 2026,Prince George's,Outpatient / IOP,Housing,Child / youth,6,0,0
+636,Nov 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,3,4,0
+637,Dec 2025,Baltimore County,Crisis stabilization,None,Child / youth,1,2,1
+638,Oct 2026,Baltimore City,Inpatient psychiatric,None,Adult,2,4,0
+639,Sep 2025,Baltimore County,Outpatient / IOP,None,Older adult,2,5,0
+640,Jun 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,4,1,0
+641,Jul 2025,Montgomery,Outpatient / IOP,Insurance,Adult,2,3,0
+642,Feb 2025,Anne Arundel,Inpatient psychiatric,None,Adult,3,0,1
+643,Feb 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,1,1
+644,Dec 2026,Baltimore County,Outpatient / IOP,Insurance,Older adult,3,1,0
+645,Aug 2025,Other counties,Inpatient psychiatric,None,Adult,1,5,0
+646,Feb 2026,Baltimore County,Residential,Insurance,Child / youth,2,0,0
+647,Mar 2026,Montgomery,Crisis stabilization,Insurance,Older adult,4,3,1
+648,Apr 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,3,2,1
+649,Jul 2025,Baltimore County,Inpatient psychiatric,None,Older adult,2,2,1
+650,Sep 2026,Prince George's,Inpatient psychiatric,Transportation,Adult,2,2,0
+651,May 2025,Baltimore County,Residential,None,Adult,2,1,0
+652,May 2026,Montgomery,Crisis stabilization,Insurance,Child / youth,3,4,0
+653,Aug 2025,Other counties,Residential,Transportation,Adult,6,2,1
+654,Nov 2025,Prince George's,Inpatient psychiatric,None,Older adult,1,8,0
+655,Jan 2025,Anne Arundel,Inpatient psychiatric,Insurance,Older adult,3,5,0
+656,Oct 2025,Montgomery,Inpatient psychiatric,None,Child / youth,6,3,1
+657,Dec 2025,Montgomery,Inpatient psychiatric,None,Child / youth,5,1,0
+658,Sep 2025,Prince George's,Residential,Insurance,Older adult,5,4,1
+659,Jan 2025,Baltimore County,Crisis stabilization,None,Adult,1,1,1
+660,Jul 2025,Other counties,Crisis stabilization,Insurance,Child / youth,1,2,0
+661,Jun 2026,Montgomery,Crisis stabilization,Insurance,Child / youth,3,2,0
+662,Dec 2026,Montgomery,Inpatient psychiatric,Insurance,Adult,4,4,1
+663,May 2026,Montgomery,Residential,None,Adult,2,0,0
+664,Oct 2026,Other counties,Crisis stabilization,Transportation,Adult,2,4,0
+665,Oct 2025,Baltimore County,Outpatient / IOP,None,Adult,1,0,1
+666,Dec 2025,Baltimore County,Residential,Transportation,Adult,4,1,0
+667,May 2026,Baltimore City,Residential,Insurance,Child / youth,3,0,1
+668,Jun 2025,Baltimore City,Outpatient / IOP,None,Child / youth,3,0,0
+669,Apr 2025,Baltimore City,Crisis stabilization,Insurance,Adult,3,4,0
+670,Dec 2025,Prince George's,Residential,None,Adult,3,2,1
+671,Mar 2026,Baltimore County,Residential,None,Child / youth,1,3,0
+672,Jul 2026,Baltimore County,Outpatient / IOP,None,Adult,1,3,0
+673,Jan 2025,Baltimore County,Outpatient / IOP,None,Adult,2,2,1
+674,Jun 2025,Other counties,Inpatient psychiatric,Insurance,Adult,4,4,1
+675,Apr 2026,Montgomery,Outpatient / IOP,None,Adult,1,4,1
+676,Jun 2025,Other counties,Inpatient psychiatric,None,Older adult,2,2,1
+677,Oct 2026,Baltimore County,Inpatient psychiatric,Insurance,Child / youth,4,4,0
+678,Oct 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,4,8,0
+679,Jul 2026,Baltimore County,Inpatient psychiatric,Housing,Older adult,3,4,1
+680,Nov 2025,Baltimore County,Crisis stabilization,Insurance,Adult,5,2,1
+681,Jan 2025,Montgomery,Inpatient psychiatric,Insurance,Child / youth,4,2,0
+682,Sep 2026,Montgomery,Crisis stabilization,None,Child / youth,5,2,1
+683,Oct 2025,Prince George's,Outpatient / IOP,None,Older adult,5,0,1
+684,Apr 2026,Prince George's,Outpatient / IOP,Insurance,Adult,5,4,1
+685,Mar 2025,Prince George's,Residential,None,Adult,6,0,1
+686,Jan 2026,Baltimore County,Residential,Housing,Adult,5,4,0
+687,Sep 2026,Baltimore County,Outpatient / IOP,None,Child / youth,3,1,1
+688,Apr 2025,Prince George's,Outpatient / IOP,Housing,Adult,4,1,1
+689,Feb 2025,Montgomery,Inpatient psychiatric,None,Child / youth,1,1,0
+690,Jul 2025,Prince George's,Crisis stabilization,Insurance,Adult,4,4,1
+691,Aug 2026,Baltimore County,Residential,None,Adult,3,0,1
+692,May 2025,Baltimore City,Inpatient psychiatric,None,Older adult,1,4,0
+693,Jan 2026,Baltimore County,Inpatient psychiatric,Housing,Older adult,1,4,0
+694,Sep 2026,Baltimore County,Inpatient psychiatric,None,Adult,4,2,1
+695,Dec 2026,Prince George's,Crisis stabilization,None,Adult,3,1,1
+696,Mar 2025,Other counties,Crisis stabilization,None,Adult,1,6,0
+697,May 2026,Prince George's,Outpatient / IOP,Housing,Adult,2,2,0
+698,Apr 2025,Montgomery,Inpatient psychiatric,None,Adult,2,2,0
+699,Sep 2026,Prince George's,Inpatient psychiatric,Housing,Adult,1,3,1
+700,Dec 2025,Prince George's,Outpatient / IOP,Insurance,Adult,6,0,1
+701,Dec 2025,Anne Arundel,Inpatient psychiatric,None,Adult,3,2,0
+702,Jul 2025,Baltimore County,Residential,None,Adult,6,5,1
+703,Aug 2026,Montgomery,Outpatient / IOP,Housing,Adult,4,4,1
+704,Jan 2025,Prince George's,Inpatient psychiatric,None,Child / youth,4,0,0
+705,Mar 2025,Prince George's,Crisis stabilization,Transportation,Adult,3,6,1
+706,Oct 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,3,5,0
+707,Oct 2025,Baltimore City,Outpatient / IOP,Housing,Adult,2,4,1
+708,Jan 2025,Other counties,Residential,Housing,Adult,1,4,0
+709,Mar 2025,Other counties,Residential,Insurance,Adult,4,0,1
+710,Jul 2026,Prince George's,Outpatient / IOP,Transportation,Adult,1,5,0
+711,Oct 2025,Baltimore City,Residential,Housing,Older adult,2,7,0
+712,Sep 2026,Prince George's,Inpatient psychiatric,None,Adult,3,6,0
+713,Mar 2026,Prince George's,Residential,Insurance,Older adult,4,0,1
+714,Nov 2025,Prince George's,Residential,None,Older adult,5,4,0
+715,Jun 2025,Montgomery,Outpatient / IOP,None,Adult,1,2,0
+716,Oct 2025,Baltimore County,Residential,None,Adult,3,1,1
+717,Jun 2026,Baltimore City,Crisis stabilization,Housing,Adult,6,0,1
+718,Aug 2026,Baltimore County,Outpatient / IOP,Insurance,Adult,1,2,1
+719,Dec 2025,Anne Arundel,Inpatient psychiatric,None,Adult,2,2,1
+720,Jan 2025,Prince George's,Outpatient / IOP,Transportation,Adult,4,0,1
+721,Oct 2026,Montgomery,Residential,Insurance,Adult,3,1,1
+722,Jul 2025,Montgomery,Outpatient / IOP,None,Older adult,2,1,1
+723,Sep 2026,Baltimore City,Crisis stabilization,Housing,Adult,2,2,1
+724,Aug 2026,Montgomery,Outpatient / IOP,None,Child / youth,3,3,1
+725,Jun 2025,Baltimore County,Crisis stabilization,None,Adult,2,0,1
+726,Dec 2026,Baltimore County,Outpatient / IOP,Insurance,Older adult,2,4,1
+727,Nov 2025,Baltimore City,Outpatient / IOP,None,Older adult,3,5,0
+728,Apr 2025,Prince George's,Crisis stabilization,None,Adult,5,2,1
+729,Aug 2025,Anne Arundel,Inpatient psychiatric,Insurance,Adult,2,5,0
+730,Apr 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,4,1
+731,May 2026,Prince George's,Outpatient / IOP,Transportation,Adult,1,3,1
+732,Aug 2026,Baltimore City,Inpatient psychiatric,None,Older adult,4,1,1
+733,Jun 2025,Prince George's,Inpatient psychiatric,Housing,Child / youth,4,2,0
+734,Sep 2025,Other counties,Outpatient / IOP,Housing,Adult,7,3,1
+735,Jan 2025,Baltimore County,Crisis stabilization,None,Adult,4,0,1
+736,Jan 2026,Prince George's,Inpatient psychiatric,Insurance,Adult,2,5,0
+737,Oct 2025,Other counties,Outpatient / IOP,None,Child / youth,6,0,1
+738,Jul 2026,Baltimore County,Outpatient / IOP,Transportation,Older adult,6,1,1
+739,Mar 2025,Baltimore County,Outpatient / IOP,Housing,Adult,4,3,1
+740,May 2025,Prince George's,Crisis stabilization,Insurance,Adult,3,0,1
+741,Dec 2026,Baltimore County,Outpatient / IOP,Insurance,Adult,3,1,0
+742,Dec 2026,Prince George's,Outpatient / IOP,None,Older adult,3,2,1
+743,Aug 2026,Baltimore City,Outpatient / IOP,Housing,Child / youth,1,0,1
+744,Jul 2026,Other counties,Inpatient psychiatric,None,Adult,3,1,0
+745,Sep 2025,Baltimore County,Residential,Insurance,Adult,5,0,0
+746,Feb 2025,Baltimore City,Inpatient psychiatric,None,Adult,8,3,1
+747,Jun 2026,Other counties,Outpatient / IOP,None,Adult,4,4,0
+748,Dec 2026,Baltimore County,Inpatient psychiatric,None,Adult,2,3,1
+749,Apr 2025,Montgomery,Crisis stabilization,None,Adult,1,2,0
+750,Mar 2026,Baltimore City,Outpatient / IOP,Housing,Adult,3,4,1
+751,May 2025,Montgomery,Inpatient psychiatric,Housing,Child / youth,2,2,0
+752,Jul 2025,Baltimore County,Outpatient / IOP,None,Adult,2,2,0
+753,Mar 2026,Anne Arundel,Outpatient / IOP,Transportation,Older adult,1,4,1
+754,Jul 2026,Prince George's,Crisis stabilization,Housing,Adult,4,0,1
+755,Dec 2026,Baltimore City,Residential,None,Child / youth,5,3,1
+756,Nov 2025,Baltimore County,Crisis stabilization,Transportation,Adult,3,2,1
+757,Jul 2026,Baltimore City,Outpatient / IOP,None,Child / youth,3,1,1
+758,Jun 2026,Prince George's,Crisis stabilization,Housing,Adult,2,2,1
+759,Mar 2025,Baltimore County,Residential,None,Adult,3,3,1
+760,May 2025,Other counties,Outpatient / IOP,Insurance,Adult,5,8,1
+761,Dec 2025,Prince George's,Inpatient psychiatric,None,Adult,1,5,0
+762,Dec 2025,Montgomery,Inpatient psychiatric,Housing,Adult,4,4,0
+763,Oct 2025,Prince George's,Crisis stabilization,None,Child / youth,1,3,0
+764,Jun 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,2,4,1
+765,Sep 2026,Other counties,Outpatient / IOP,None,Adult,2,5,0
+766,Aug 2025,Baltimore County,Inpatient psychiatric,None,Adult,3,1,1
+767,Mar 2026,Prince George's,Outpatient / IOP,Housing,Adult,1,0,1
+768,Sep 2025,Baltimore County,Outpatient / IOP,None,Adult,2,0,1
+769,Jul 2026,Prince George's,Outpatient / IOP,Housing,Older adult,5,4,1
+770,Jul 2025,Montgomery,Crisis stabilization,Insurance,Child / youth,2,2,1
+771,Aug 2025,Montgomery,Inpatient psychiatric,Transportation,Adult,1,4,1
+772,Apr 2026,Prince George's,Outpatient / IOP,Housing,Adult,5,3,1
+773,May 2025,Montgomery,Outpatient / IOP,Insurance,Older adult,2,3,1
+774,Oct 2026,Other counties,Inpatient psychiatric,Transportation,Child / youth,2,4,0
+775,Jun 2026,Baltimore City,Crisis stabilization,Housing,Adult,1,1,0
+776,Jun 2026,Montgomery,Crisis stabilization,Housing,Child / youth,3,1,1
+777,May 2025,Baltimore City,Outpatient / IOP,Insurance,Child / youth,1,2,1
+778,Oct 2026,Baltimore City,Outpatient / IOP,None,Older adult,3,4,0
+779,Feb 2025,Baltimore City,Residential,Housing,Adult,1,1,0
+780,Nov 2026,Baltimore County,Crisis stabilization,Housing,Older adult,5,7,0
+781,May 2025,Baltimore City,Crisis stabilization,Housing,Adult,1,3,0
+782,Oct 2025,Baltimore County,Residential,None,Older adult,5,2,1
+783,Sep 2025,Baltimore City,Inpatient psychiatric,None,Adult,4,1,1
+784,Dec 2025,Other counties,Outpatient / IOP,Housing,Adult,5,5,0
+785,Jul 2025,Prince George's,Outpatient / IOP,None,Adult,2,4,1
+786,Nov 2025,Baltimore City,Residential,None,Adult,5,1,1
+787,Aug 2026,Anne Arundel,Residential,Housing,Older adult,3,0,1
+788,Apr 2025,Baltimore County,Crisis stabilization,Insurance,Adult,7,1,1
+789,Sep 2026,Baltimore County,Crisis stabilization,Insurance,Adult,1,3,0
+790,Nov 2025,Baltimore County,Outpatient / IOP,Transportation,Older adult,1,4,0
+791,Mar 2026,Montgomery,Inpatient psychiatric,Insurance,Child / youth,5,0,1
+792,Mar 2026,Baltimore County,Inpatient psychiatric,Insurance,Adult,3,2,1
+793,Mar 2025,Baltimore City,Outpatient / IOP,None,Adult,2,0,1
+794,May 2026,Prince George's,Crisis stabilization,Insurance,Older adult,7,0,1
+795,Dec 2025,Montgomery,Outpatient / IOP,Housing,Child / youth,3,7,0
+796,Mar 2025,Baltimore City,Residential,Housing,Adult,2,4,0
+797,Feb 2026,Other counties,Outpatient / IOP,None,Adult,4,4,1
+798,Feb 2025,Other counties,Inpatient psychiatric,None,Older adult,1,5,0
+799,Dec 2026,Montgomery,Outpatient / IOP,None,Older adult,5,3,1
+800,Jun 2025,Baltimore City,Outpatient / IOP,Transportation,Adult,2,2,1
+801,Oct 2025,Montgomery,Inpatient psychiatric,None,Older adult,5,1,1
+802,Sep 2025,Prince George's,Crisis stabilization,None,Adult,3,2,1
+803,Jul 2026,Prince George's,Outpatient / IOP,None,Older adult,3,0,0
+804,Feb 2025,Anne Arundel,Outpatient / IOP,Insurance,Adult,5,0,1
+805,Oct 2025,Montgomery,Inpatient psychiatric,None,Adult,1,1,1
+806,Oct 2025,Prince George's,Crisis stabilization,Insurance,Older adult,4,0,0
+807,Feb 2025,Other counties,Outpatient / IOP,Insurance,Adult,4,2,0
+808,Feb 2026,Baltimore City,Outpatient / IOP,Housing,Older adult,3,6,1
+809,Mar 2025,Baltimore County,Residential,Insurance,Adult,2,3,1
+810,Nov 2026,Baltimore City,Outpatient / IOP,Housing,Adult,2,2,0
+811,Feb 2026,Anne Arundel,Inpatient psychiatric,None,Adult,1,3,1
+812,Jul 2026,Baltimore City,Crisis stabilization,Insurance,Adult,1,2,0
+813,Mar 2025,Anne Arundel,Outpatient / IOP,None,Adult,5,0,1
+814,Nov 2026,Baltimore County,Outpatient / IOP,None,Older adult,2,5,1
+815,Feb 2025,Montgomery,Inpatient psychiatric,Transportation,Older adult,5,0,1
+816,Jun 2025,Other counties,Residential,Housing,Adult,3,5,0
+817,Sep 2026,Prince George's,Outpatient / IOP,None,Older adult,1,3,0
+818,Aug 2026,Baltimore City,Outpatient / IOP,Housing,Child / youth,2,1,1
+819,Jun 2025,Anne Arundel,Crisis stabilization,Insurance,Adult,5,0,1
+820,Aug 2026,Anne Arundel,Outpatient / IOP,Insurance,Adult,3,1,1
+821,Apr 2025,Prince George's,Crisis stabilization,Housing,Child / youth,3,5,1
+822,Mar 2025,Other counties,Inpatient psychiatric,Transportation,Adult,2,4,0
+823,Jun 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,2,0,1
+824,Sep 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,1,2,0
+825,Aug 2026,Baltimore County,Crisis stabilization,Insurance,Adult,4,4,1
+826,Aug 2026,Baltimore City,Inpatient psychiatric,Insurance,Older adult,1,1,1
+827,Feb 2025,Baltimore County,Outpatient / IOP,None,Child / youth,5,2,1
+828,Nov 2025,Other counties,Outpatient / IOP,None,Older adult,1,4,0
+829,Jun 2025,Baltimore County,Inpatient psychiatric,None,Adult,3,2,1
+830,Apr 2026,Other counties,Crisis stabilization,None,Older adult,4,1,1
+831,Nov 2025,Baltimore City,Inpatient psychiatric,None,Older adult,1,1,1
+832,Feb 2025,Prince George's,Crisis stabilization,None,Adult,2,3,0
+833,May 2026,Montgomery,Outpatient / IOP,None,Adult,4,3,1
+834,Nov 2025,Anne Arundel,Outpatient / IOP,None,Child / youth,6,2,1
+835,Aug 2026,Baltimore County,Inpatient psychiatric,Housing,Child / youth,2,3,1
+836,Jan 2025,Prince George's,Crisis stabilization,Transportation,Adult,6,4,1
+837,Apr 2025,Baltimore City,Outpatient / IOP,None,Child / youth,4,3,1
+838,Jan 2026,Baltimore County,Crisis stabilization,None,Adult,1,2,1
+839,Jul 2025,Baltimore City,Outpatient / IOP,Insurance,Child / youth,4,0,1
+840,Mar 2026,Montgomery,Residential,Housing,Child / youth,2,0,1
+841,May 2025,Baltimore City,Residential,None,Child / youth,3,0,1
+842,Sep 2025,Montgomery,Inpatient psychiatric,Housing,Adult,4,0,0
+843,Feb 2026,Montgomery,Outpatient / IOP,None,Older adult,1,1,1
+844,Apr 2025,Baltimore City,Residential,Insurance,Older adult,2,3,1
+845,Jun 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,3,3,0
+846,Dec 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,4,1,1
+847,Jun 2026,Prince George's,Outpatient / IOP,Transportation,Older adult,6,6,1
+848,Jan 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,2,6,0
+849,Oct 2025,Prince George's,Crisis stabilization,None,Child / youth,4,2,1
+850,Sep 2025,Anne Arundel,Outpatient / IOP,Housing,Adult,3,6,0
+851,Feb 2026,Baltimore City,Inpatient psychiatric,Housing,Older adult,3,5,0
+852,Jul 2025,Baltimore County,Crisis stabilization,None,Adult,3,3,0
+853,Apr 2026,Prince George's,Outpatient / IOP,Insurance,Adult,2,2,0
+854,Aug 2026,Prince George's,Crisis stabilization,None,Adult,3,0,1
+855,Sep 2026,Montgomery,Crisis stabilization,None,Adult,5,2,1
+856,Dec 2026,Prince George's,Crisis stabilization,Insurance,Adult,1,3,1
+857,Jun 2025,Baltimore City,Crisis stabilization,None,Adult,3,3,0
+858,Jan 2025,Prince George's,Inpatient psychiatric,None,Child / youth,2,1,0
+859,Oct 2026,Baltimore City,Residential,None,Adult,3,2,1
+860,Jul 2025,Baltimore County,Inpatient psychiatric,None,Older adult,3,0,1
+861,Jun 2026,Baltimore County,Crisis stabilization,None,Child / youth,4,1,1
+862,Mar 2026,Baltimore City,Inpatient psychiatric,None,Older adult,6,6,0
+863,Mar 2026,Baltimore City,Outpatient / IOP,None,Adult,6,5,0
+864,Jul 2025,Baltimore City,Outpatient / IOP,Housing,Adult,4,2,1
+865,Nov 2026,Prince George's,Residential,Insurance,Adult,2,4,0
+866,Jan 2026,Anne Arundel,Crisis stabilization,Housing,Adult,3,2,0
+867,Jan 2025,Baltimore County,Outpatient / IOP,None,Child / youth,4,6,1
+868,Sep 2026,Other counties,Crisis stabilization,Transportation,Adult,1,3,0
+869,May 2025,Baltimore County,Crisis stabilization,None,Adult,2,1,1
+870,Jun 2026,Baltimore County,Residential,None,Child / youth,3,2,1
+871,Feb 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,5,1
+872,May 2026,Baltimore County,Outpatient / IOP,Insurance,Older adult,4,2,1
+873,Nov 2025,Montgomery,Residential,None,Older adult,3,1,0
+874,Oct 2025,Baltimore County,Crisis stabilization,Transportation,Adult,2,5,0
+875,Nov 2026,Montgomery,Inpatient psychiatric,Insurance,Older adult,2,3,0
+876,Mar 2026,Baltimore City,Residential,None,Older adult,4,2,0
+877,Jun 2025,Anne Arundel,Residential,None,Older adult,3,4,1
+878,Nov 2025,Prince George's,Outpatient / IOP,None,Child / youth,3,3,1
+879,Sep 2026,Baltimore County,Residential,None,Adult,3,2,1
+880,Jan 2026,Baltimore City,Inpatient psychiatric,None,Adult,4,4,1
+881,Mar 2025,Anne Arundel,Outpatient / IOP,None,Child / youth,4,3,1
+882,Jan 2026,Baltimore County,Residential,Housing,Adult,3,0,1
+883,Oct 2025,Baltimore City,Crisis stabilization,None,Adult,3,2,1
+884,May 2026,Baltimore City,Outpatient / IOP,None,Adult,5,3,1
+885,Sep 2026,Baltimore County,Outpatient / IOP,None,Older adult,2,0,0
+886,Mar 2026,Baltimore County,Residential,Transportation,Adult,1,4,1
+887,Nov 2026,Baltimore County,Crisis stabilization,Housing,Adult,4,1,1
+888,May 2026,Montgomery,Crisis stabilization,None,Child / youth,3,4,1
+889,Jun 2025,Baltimore City,Inpatient psychiatric,Housing,Child / youth,7,5,0
+890,Mar 2026,Prince George's,Outpatient / IOP,Insurance,Adult,3,1,1
+891,Feb 2025,Anne Arundel,Outpatient / IOP,Housing,Adult,3,4,1
+892,Feb 2025,Montgomery,Inpatient psychiatric,Insurance,Adult,2,1,0
+893,Apr 2026,Other counties,Outpatient / IOP,None,Adult,1,0,1
+894,May 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,5,1,1
+895,Sep 2025,Montgomery,Outpatient / IOP,None,Child / youth,1,3,1
+896,Dec 2026,Other counties,Outpatient / IOP,None,Older adult,3,1,1
+897,Jul 2025,Baltimore County,Residential,None,Adult,1,6,0
+898,Jul 2025,Montgomery,Crisis stabilization,Housing,Child / youth,1,7,0
+899,Aug 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,4,1
+900,Apr 2025,Baltimore City,Outpatient / IOP,Housing,Child / youth,2,2,0
+901,Feb 2026,Baltimore County,Outpatient / IOP,None,Adult,3,3,0
+902,Sep 2025,Montgomery,Residential,Housing,Adult,3,1,1
+903,May 2025,Baltimore City,Outpatient / IOP,Transportation,Adult,2,4,0
+904,Oct 2025,Baltimore City,Outpatient / IOP,Insurance,Older adult,3,3,0
+905,Dec 2025,Prince George's,Residential,Housing,Adult,3,4,0
+906,Sep 2025,Anne Arundel,Residential,Insurance,Child / youth,3,3,0
+907,Aug 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,3,2,1
+908,Feb 2026,Baltimore County,Outpatient / IOP,Housing,Child / youth,2,5,0
+909,Dec 2026,Baltimore City,Outpatient / IOP,None,Adult,3,0,1
+910,Jun 2025,Baltimore County,Outpatient / IOP,None,Child / youth,3,2,1
+911,Nov 2025,Prince George's,Crisis stabilization,Insurance,Adult,2,3,0
+912,Feb 2025,Montgomery,Outpatient / IOP,Insurance,Adult,3,2,1
+913,Aug 2026,Baltimore City,Crisis stabilization,None,Adult,2,3,0
+914,Jun 2025,Baltimore City,Inpatient psychiatric,None,Adult,7,4,1
+915,Dec 2025,Montgomery,Outpatient / IOP,Transportation,Older adult,3,1,1
+916,Aug 2025,Baltimore City,Inpatient psychiatric,Housing,Older adult,2,4,1
+917,Sep 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,6,0,1
+918,Feb 2025,Montgomery,Inpatient psychiatric,None,Child / youth,3,3,0
+919,Jun 2025,Baltimore City,Crisis stabilization,None,Child / youth,1,0,1
+920,Mar 2025,Montgomery,Crisis stabilization,Transportation,Adult,1,1,1
+921,Feb 2026,Other counties,Inpatient psychiatric,Insurance,Older adult,4,4,1
+922,Apr 2026,Prince George's,Inpatient psychiatric,Housing,Adult,3,3,1
+923,Apr 2025,Baltimore County,Inpatient psychiatric,Transportation,Adult,4,0,1
+924,Mar 2025,Prince George's,Inpatient psychiatric,None,Child / youth,2,4,1
+925,Feb 2026,Montgomery,Crisis stabilization,Housing,Older adult,5,4,0
+926,Mar 2025,Other counties,Outpatient / IOP,None,Older adult,4,3,1
+927,Jul 2026,Baltimore City,Inpatient psychiatric,None,Adult,3,5,1
+928,Aug 2025,Baltimore City,Residential,None,Adult,3,1,0
+929,May 2025,Baltimore City,Residential,None,Child / youth,4,3,1
+930,Jan 2026,Montgomery,Outpatient / IOP,Transportation,Adult,1,0,1
+931,Mar 2025,Montgomery,Residential,Insurance,Child / youth,4,1,1
+932,May 2025,Baltimore County,Outpatient / IOP,None,Child / youth,4,2,1
+933,Jul 2025,Montgomery,Outpatient / IOP,Housing,Adult,3,0,1
+934,Mar 2025,Montgomery,Outpatient / IOP,None,Adult,1,1,0
+935,Nov 2026,Baltimore County,Crisis stabilization,Insurance,Adult,3,4,1
+936,Dec 2025,Montgomery,Inpatient psychiatric,None,Adult,4,4,1
+937,Aug 2026,Baltimore County,Outpatient / IOP,None,Adult,3,2,1
+938,Feb 2026,Anne Arundel,Crisis stabilization,None,Adult,3,1,1
+939,Apr 2025,Montgomery,Inpatient psychiatric,None,Older adult,6,5,1
+940,Oct 2025,Prince George's,Outpatient / IOP,Insurance,Older adult,4,6,0
+941,Mar 2025,Anne Arundel,Outpatient / IOP,None,Child / youth,4,6,0
+942,Apr 2026,Prince George's,Residential,None,Adult,1,2,1
+943,Jun 2026,Montgomery,Inpatient psychiatric,Insurance,Child / youth,2,0,1
+944,Apr 2026,Anne Arundel,Residential,Insurance,Adult,2,2,0
+945,May 2026,Baltimore County,Residential,Transportation,Adult,1,5,0
+946,Dec 2026,Montgomery,Outpatient / IOP,None,Adult,4,5,0
+947,Jan 2025,Montgomery,Residential,None,Adult,1,4,1
+948,Jul 2026,Baltimore City,Outpatient / IOP,Housing,Adult,4,5,0
+949,Jun 2026,Other counties,Crisis stabilization,Insurance,Older adult,3,2,1
+950,May 2025,Baltimore City,Crisis stabilization,None,Adult,1,5,1
+951,Aug 2026,Baltimore County,Residential,None,Adult,3,1,1
+952,Nov 2025,Other counties,Crisis stabilization,Transportation,Child / youth,6,0,1
+953,Oct 2026,Baltimore City,Crisis stabilization,None,Child / youth,3,1,1
+954,Oct 2026,Baltimore County,Outpatient / IOP,None,Adult,1,0,1
+955,Apr 2025,Baltimore City,Inpatient psychiatric,Transportation,Child / youth,4,2,0
+956,Aug 2026,Baltimore County,Inpatient psychiatric,Housing,Child / youth,3,5,0
+957,Oct 2025,Baltimore City,Crisis stabilization,None,Adult,2,0,0
+958,Nov 2025,Montgomery,Outpatient / IOP,None,Adult,4,1,1
+959,Feb 2026,Baltimore City,Inpatient psychiatric,Insurance,Child / youth,2,2,1
+960,Dec 2025,Baltimore County,Residential,Housing,Adult,3,2,0
+961,Jul 2026,Anne Arundel,Outpatient / IOP,Housing,Older adult,3,4,1
+962,Feb 2025,Baltimore City,Outpatient / IOP,None,Adult,2,1,1
+963,Mar 2025,Anne Arundel,Crisis stabilization,None,Child / youth,4,5,0
+964,Feb 2026,Baltimore County,Crisis stabilization,Housing,Older adult,3,4,1
+965,May 2025,Anne Arundel,Outpatient / IOP,Housing,Adult,2,2,1
+966,Dec 2025,Baltimore County,Crisis stabilization,None,Adult,3,3,1
+967,Apr 2025,Anne Arundel,Crisis stabilization,Insurance,Child / youth,1,6,0
+968,May 2025,Baltimore City,Residential,Insurance,Adult,3,3,1
+969,Aug 2026,Anne Arundel,Residential,Transportation,Older adult,1,1,1
+970,Feb 2026,Baltimore City,Residential,Transportation,Adult,3,4,1
+971,Feb 2025,Baltimore City,Crisis stabilization,None,Older adult,4,0,1
+972,Nov 2025,Prince George's,Outpatient / IOP,None,Older adult,2,2,0
+973,Sep 2026,Baltimore City,Inpatient psychiatric,None,Adult,3,5,0
+974,Aug 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,5,5,0
+975,Sep 2026,Baltimore City,Crisis stabilization,None,Older adult,4,5,0
+976,Jan 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,4,0,1
+977,Oct 2026,Baltimore County,Crisis stabilization,None,Adult,2,1,1
+978,Dec 2025,Anne Arundel,Residential,Insurance,Older adult,4,1,1
+979,Feb 2025,Baltimore County,Inpatient psychiatric,None,Adult,4,2,1
+980,Aug 2026,Other counties,Inpatient psychiatric,Transportation,Older adult,7,3,1
+981,Jan 2026,Anne Arundel,Outpatient / IOP,Housing,Adult,2,3,0
+982,Sep 2025,Anne Arundel,Residential,Insurance,Adult,3,2,1
+983,Jan 2025,Baltimore County,Crisis stabilization,Transportation,Adult,1,4,0
+984,Feb 2026,Other counties,Outpatient / IOP,None,Adult,5,0,0
+985,Sep 2026,Baltimore City,Inpatient psychiatric,None,Adult,2,6,1
+986,Jun 2026,Other counties,Inpatient psychiatric,Insurance,Adult,1,0,1
+987,Mar 2025,Baltimore County,Inpatient psychiatric,None,Child / youth,5,7,0
+988,Feb 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,3,5,1
+989,Mar 2026,Prince George's,Crisis stabilization,None,Adult,2,2,0
+990,Jul 2025,Montgomery,Outpatient / IOP,None,Adult,5,1,1
+991,Jan 2026,Baltimore County,Outpatient / IOP,None,Older adult,2,4,1
+992,Jul 2025,Montgomery,Crisis stabilization,None,Adult,3,4,1
+993,Dec 2026,Anne Arundel,Outpatient / IOP,Insurance,Child / youth,4,3,1
+994,Nov 2025,Anne Arundel,Residential,None,Adult,1,1,0
+995,May 2026,Baltimore City,Crisis stabilization,None,Adult,5,1,1
+996,May 2026,Prince George's,Crisis stabilization,None,Adult,5,1,1
+997,Apr 2026,Baltimore City,Crisis stabilization,None,Adult,4,8,1
+998,Mar 2025,Baltimore County,Inpatient psychiatric,Housing,Adult,1,2,1
+999,Nov 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,1,3,0
+1000,Jan 2026,Montgomery,Inpatient psychiatric,Insurance,Child / youth,4,3,0
+1001,Mar 2026,Anne Arundel,Inpatient psychiatric,Housing,Adult,2,2,0
+1002,Jun 2025,Baltimore City,Outpatient / IOP,None,Child / youth,3,6,0
+1003,Mar 2025,Montgomery,Inpatient psychiatric,None,Adult,4,4,0
+1004,Nov 2025,Prince George's,Crisis stabilization,Housing,Adult,3,0,0
+1005,May 2026,Other counties,Outpatient / IOP,Insurance,Adult,3,3,1
+1006,Mar 2025,Anne Arundel,Residential,Insurance,Adult,3,3,1
+1007,Jun 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,4,0,1
+1008,Dec 2026,Baltimore City,Inpatient psychiatric,Transportation,Older adult,3,1,1
+1009,Dec 2026,Anne Arundel,Crisis stabilization,None,Older adult,4,4,1
+1010,Aug 2026,Prince George's,Crisis stabilization,Transportation,Adult,1,4,0
+1011,Jun 2026,Prince George's,Outpatient / IOP,None,Adult,2,0,1
+1012,Aug 2026,Montgomery,Crisis stabilization,Insurance,Older adult,2,3,1
+1013,Jul 2026,Other counties,Inpatient psychiatric,Housing,Adult,3,5,0
+1014,Apr 2025,Baltimore County,Residential,None,Child / youth,1,3,1
+1015,Jul 2026,Montgomery,Crisis stabilization,Housing,Adult,4,3,1
+1016,Aug 2026,Baltimore City,Crisis stabilization,Insurance,Older adult,4,0,0
+1017,Oct 2025,Prince George's,Inpatient psychiatric,None,Adult,5,7,0
+1018,Aug 2025,Baltimore City,Inpatient psychiatric,None,Older adult,2,5,1
+1019,Oct 2026,Baltimore City,Residential,None,Older adult,2,0,1
+1020,Oct 2025,Other counties,Outpatient / IOP,None,Adult,4,3,1
+1021,Sep 2025,Prince George's,Inpatient psychiatric,None,Child / youth,3,3,1
+1022,Nov 2025,Prince George's,Residential,Transportation,Child / youth,5,1,1
+1023,Jun 2026,Baltimore County,Crisis stabilization,None,Adult,4,4,1
+1024,Nov 2025,Prince George's,Residential,None,Older adult,1,4,0
+1025,Dec 2025,Baltimore County,Crisis stabilization,None,Adult,3,2,1
+1026,Jan 2025,Montgomery,Residential,None,Child / youth,2,3,1
+1027,Sep 2026,Baltimore City,Crisis stabilization,Housing,Child / youth,3,7,0
+1028,Sep 2026,Montgomery,Crisis stabilization,Transportation,Adult,1,3,1
+1029,Aug 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,3,1,0
+1030,Nov 2025,Prince George's,Residential,None,Adult,4,0,1
+1031,Jun 2025,Other counties,Residential,None,Child / youth,4,3,0
+1032,May 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,4,2,0
+1033,Jan 2026,Montgomery,Crisis stabilization,Housing,Adult,2,6,1
+1034,Aug 2025,Baltimore County,Residential,None,Older adult,3,3,1
+1035,Jul 2025,Anne Arundel,Crisis stabilization,None,Child / youth,5,3,1
+1036,Oct 2026,Other counties,Inpatient psychiatric,None,Adult,5,1,1
+1037,Oct 2026,Baltimore City,Inpatient psychiatric,None,Adult,3,3,0
+1038,Jun 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,1,1
+1039,Oct 2025,Prince George's,Outpatient / IOP,Housing,Adult,1,4,1
+1040,Sep 2025,Anne Arundel,Outpatient / IOP,None,Child / youth,5,1,1
+1041,Jun 2026,Baltimore City,Inpatient psychiatric,Housing,Adult,3,2,1
+1042,May 2025,Baltimore City,Outpatient / IOP,Housing,Adult,3,1,0
+1043,Mar 2025,Baltimore City,Residential,Housing,Adult,3,1,0
+1044,Feb 2025,Baltimore County,Residential,Housing,Older adult,3,3,1
+1045,Oct 2025,Baltimore County,Residential,None,Adult,4,5,0
+1046,May 2025,Baltimore City,Crisis stabilization,Insurance,Child / youth,3,3,0
+1047,Nov 2025,Baltimore City,Crisis stabilization,Insurance,Adult,4,6,0
+1048,Oct 2025,Prince George's,Inpatient psychiatric,None,Older adult,5,1,1
+1049,Mar 2025,Montgomery,Inpatient psychiatric,None,Adult,5,0,1
+1050,May 2025,Baltimore City,Inpatient psychiatric,Housing,Older adult,3,1,0
+1051,Mar 2026,Montgomery,Inpatient psychiatric,None,Child / youth,5,0,1
+1052,Oct 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,2,6,1
+1053,Jun 2025,Other counties,Crisis stabilization,Housing,Child / youth,1,3,0
+1054,Nov 2025,Baltimore County,Inpatient psychiatric,None,Adult,1,2,0
+1055,Mar 2025,Baltimore County,Residential,None,Child / youth,3,4,0
+1056,Jul 2026,Other counties,Inpatient psychiatric,Transportation,Adult,3,4,1
+1057,Dec 2025,Baltimore County,Outpatient / IOP,None,Adult,4,4,1
+1058,Jun 2026,Baltimore County,Inpatient psychiatric,Transportation,Adult,3,1,1
+1059,Mar 2026,Montgomery,Inpatient psychiatric,Housing,Adult,1,3,0
+1060,Aug 2026,Baltimore City,Outpatient / IOP,Insurance,Child / youth,6,1,1
+1061,Dec 2026,Baltimore City,Inpatient psychiatric,None,Adult,5,3,1
+1062,Feb 2026,Prince George's,Inpatient psychiatric,None,Child / youth,1,3,1
+1063,Feb 2025,Baltimore County,Residential,None,Adult,1,2,0
+1064,Apr 2026,Prince George's,Residential,Insurance,Child / youth,3,3,0
+1065,Aug 2026,Baltimore County,Crisis stabilization,Housing,Adult,4,4,1
+1066,Apr 2025,Baltimore County,Outpatient / IOP,Insurance,Adult,3,4,0
+1067,Oct 2026,Montgomery,Outpatient / IOP,None,Child / youth,2,0,1
+1068,Feb 2026,Prince George's,Crisis stabilization,None,Child / youth,2,2,0
+1069,Mar 2026,Montgomery,Outpatient / IOP,None,Adult,3,0,1
+1070,Mar 2026,Baltimore City,Crisis stabilization,None,Older adult,4,4,1
+1071,Apr 2025,Anne Arundel,Outpatient / IOP,None,Adult,1,4,1
+1072,Jun 2026,Montgomery,Residential,Insurance,Adult,2,3,0
+1073,Oct 2025,Montgomery,Crisis stabilization,Transportation,Adult,3,1,1
+1074,May 2025,Prince George's,Crisis stabilization,None,Child / youth,4,4,1
+1075,Feb 2025,Baltimore County,Residential,Insurance,Older adult,1,0,1
+1076,Oct 2025,Baltimore City,Outpatient / IOP,None,Child / youth,1,3,0
+1077,May 2025,Baltimore County,Crisis stabilization,None,Adult,5,2,1
+1078,Aug 2026,Prince George's,Inpatient psychiatric,None,Adult,6,2,1
+1079,Oct 2026,Baltimore City,Residential,Housing,Adult,3,2,0
+1080,May 2026,Baltimore County,Outpatient / IOP,None,Adult,6,4,1
+1081,Jul 2025,Baltimore City,Crisis stabilization,Housing,Adult,3,4,0
+1082,Apr 2025,Baltimore City,Inpatient psychiatric,None,Older adult,2,8,0
+1083,Mar 2026,Montgomery,Inpatient psychiatric,Transportation,Child / youth,2,2,0
+1084,Feb 2026,Other counties,Inpatient psychiatric,Insurance,Older adult,2,1,0
+1085,Nov 2026,Other counties,Residential,Insurance,Adult,5,2,0
+1086,Apr 2025,Baltimore County,Residential,Insurance,Adult,1,6,1
+1087,Dec 2025,Prince George's,Outpatient / IOP,Housing,Adult,3,2,1
+1088,Feb 2026,Baltimore County,Inpatient psychiatric,Insurance,Child / youth,2,4,1
+1089,Feb 2026,Baltimore County,Inpatient psychiatric,None,Adult,5,1,1
+1090,Nov 2026,Baltimore City,Outpatient / IOP,None,Adult,2,0,1
+1091,Jan 2025,Prince George's,Residential,None,Adult,5,1,1
+1092,Dec 2025,Prince George's,Crisis stabilization,Insurance,Adult,4,6,1
+1093,Aug 2026,Baltimore County,Crisis stabilization,None,Child / youth,4,1,1
+1094,Oct 2025,Prince George's,Inpatient psychiatric,Housing,Child / youth,3,0,1
+1095,Jan 2026,Prince George's,Crisis stabilization,Housing,Child / youth,5,3,0
+1096,Sep 2025,Montgomery,Residential,None,Older adult,4,1,1
+1097,Jul 2025,Montgomery,Crisis stabilization,Housing,Adult,5,3,1
+1098,May 2026,Other counties,Inpatient psychiatric,Insurance,Adult,5,4,0
+1099,Sep 2025,Baltimore City,Outpatient / IOP,None,Child / youth,1,0,1
+1100,Dec 2025,Other counties,Crisis stabilization,Transportation,Child / youth,3,3,1
+1101,Dec 2025,Baltimore County,Crisis stabilization,None,Child / youth,1,4,0
+1102,Apr 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,4,4,1
+1103,Apr 2026,Prince George's,Outpatient / IOP,Transportation,Adult,4,3,0
+1104,Mar 2025,Montgomery,Outpatient / IOP,None,Child / youth,1,4,0
+1105,Nov 2026,Baltimore City,Residential,Insurance,Older adult,3,0,0
+1106,Dec 2026,Baltimore County,Outpatient / IOP,None,Adult,2,1,0
+1107,Oct 2025,Prince George's,Outpatient / IOP,Insurance,Adult,4,2,1
+1108,Jan 2025,Other counties,Outpatient / IOP,None,Child / youth,5,3,1
+1109,Aug 2025,Baltimore County,Crisis stabilization,None,Adult,1,2,1
+1110,Jun 2025,Montgomery,Inpatient psychiatric,None,Child / youth,3,0,1
+1111,Jan 2025,Prince George's,Residential,None,Older adult,4,4,0
+1112,Jan 2025,Baltimore County,Crisis stabilization,Insurance,Adult,2,2,1
+1113,May 2025,Prince George's,Outpatient / IOP,None,Older adult,4,5,1
+1114,May 2025,Baltimore County,Outpatient / IOP,None,Child / youth,3,4,1
+1115,Feb 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,4,7,1
+1116,Jun 2025,Prince George's,Outpatient / IOP,Transportation,Older adult,6,0,1
+1117,Oct 2026,Other counties,Outpatient / IOP,Housing,Adult,4,0,1
+1118,May 2025,Other counties,Inpatient psychiatric,Insurance,Older adult,5,0,1
+1119,Jan 2025,Prince George's,Crisis stabilization,None,Adult,6,3,1
+1120,Mar 2025,Baltimore City,Residential,None,Child / youth,3,2,0
+1121,Aug 2026,Baltimore City,Outpatient / IOP,None,Older adult,3,1,1
+1122,May 2026,Montgomery,Outpatient / IOP,None,Older adult,2,4,1
+1123,Dec 2026,Prince George's,Crisis stabilization,None,Adult,3,3,1
+1124,Sep 2025,Baltimore City,Residential,None,Adult,3,0,1
+1125,May 2026,Baltimore City,Outpatient / IOP,Housing,Adult,2,3,1
+1126,Jan 2025,Baltimore County,Outpatient / IOP,None,Child / youth,3,2,1
+1127,Oct 2026,Baltimore County,Residential,Transportation,Adult,6,2,1
+1128,Aug 2025,Prince George's,Crisis stabilization,Housing,Adult,1,4,0
+1129,May 2025,Other counties,Residential,None,Adult,3,5,0
+1130,Jan 2025,Montgomery,Inpatient psychiatric,None,Adult,2,3,1
+1131,Jul 2025,Baltimore City,Outpatient / IOP,Housing,Child / youth,1,3,1
+1132,Dec 2025,Other counties,Outpatient / IOP,Housing,Adult,4,0,0
+1133,Oct 2025,Montgomery,Outpatient / IOP,None,Child / youth,5,2,1
+1134,Jul 2026,Prince George's,Outpatient / IOP,None,Adult,3,0,1
+1135,Aug 2025,Montgomery,Crisis stabilization,Insurance,Child / youth,2,1,0
+1136,Apr 2026,Prince George's,Inpatient psychiatric,None,Adult,3,2,0
+1137,Jun 2025,Prince George's,Outpatient / IOP,None,Adult,3,0,1
+1138,Jan 2025,Baltimore City,Inpatient psychiatric,Insurance,Adult,3,1,1
+1139,Jul 2026,Other counties,Outpatient / IOP,Housing,Older adult,5,2,1
+1140,Dec 2026,Montgomery,Inpatient psychiatric,Housing,Older adult,4,4,0
+1141,Mar 2026,Montgomery,Residential,Insurance,Older adult,5,2,0
+1142,May 2025,Baltimore County,Residential,None,Adult,4,2,1
+1143,Feb 2025,Baltimore City,Crisis stabilization,None,Adult,2,5,1
+1144,Aug 2025,Baltimore City,Crisis stabilization,None,Child / youth,3,2,0
+1145,Oct 2026,Prince George's,Crisis stabilization,Housing,Adult,5,5,1
+1146,May 2025,Prince George's,Crisis stabilization,Transportation,Adult,2,1,1
+1147,Dec 2026,Prince George's,Inpatient psychiatric,None,Adult,6,3,1
+1148,Jul 2025,Baltimore County,Inpatient psychiatric,None,Adult,3,3,1
+1149,May 2025,Baltimore City,Crisis stabilization,None,Older adult,4,5,1
+1150,Jan 2025,Baltimore County,Outpatient / IOP,Housing,Adult,4,1,1
+1151,Feb 2025,Montgomery,Crisis stabilization,Housing,Older adult,3,0,1
+1152,Oct 2026,Montgomery,Outpatient / IOP,Transportation,Adult,6,3,1
+1153,Jun 2025,Other counties,Outpatient / IOP,Housing,Older adult,4,3,1
+1154,Sep 2025,Baltimore City,Crisis stabilization,None,Adult,3,2,1
+1155,Apr 2026,Baltimore City,Inpatient psychiatric,Transportation,Adult,1,2,0
+1156,Oct 2026,Montgomery,Crisis stabilization,None,Older adult,4,6,0
+1157,Dec 2025,Baltimore City,Residential,None,Adult,5,0,1
+1158,Feb 2026,Baltimore County,Crisis stabilization,None,Child / youth,2,3,1
+1159,Aug 2025,Prince George's,Outpatient / IOP,None,Adult,5,4,1
+1160,Mar 2025,Other counties,Outpatient / IOP,None,Adult,1,4,0
+1161,May 2025,Prince George's,Outpatient / IOP,None,Older adult,2,2,1
+1162,Sep 2026,Baltimore County,Crisis stabilization,None,Older adult,2,5,1
+1163,Jan 2026,Prince George's,Inpatient psychiatric,None,Adult,4,5,0
+1164,Feb 2025,Prince George's,Crisis stabilization,Insurance,Older adult,4,1,0
+1165,Mar 2025,Prince George's,Crisis stabilization,None,Adult,3,4,1
+1166,Feb 2025,Baltimore City,Crisis stabilization,None,Adult,3,6,0
+1167,Apr 2025,Baltimore City,Outpatient / IOP,Insurance,Child / youth,2,2,0
+1168,Dec 2025,Prince George's,Crisis stabilization,Housing,Child / youth,6,2,0
+1169,Jan 2026,Prince George's,Inpatient psychiatric,None,Adult,6,3,1
+1170,Aug 2025,Baltimore County,Residential,None,Adult,3,2,0
+1171,Jan 2026,Baltimore County,Crisis stabilization,None,Older adult,1,1,0
+1172,Sep 2025,Prince George's,Inpatient psychiatric,None,Adult,1,4,1
+1173,Nov 2025,Prince George's,Outpatient / IOP,Insurance,Adult,3,1,0
+1174,May 2026,Prince George's,Crisis stabilization,Transportation,Adult,6,2,1
+1175,Apr 2025,Anne Arundel,Outpatient / IOP,None,Adult,4,4,1
+1176,Feb 2025,Baltimore City,Crisis stabilization,Insurance,Adult,3,2,1
+1177,Aug 2026,Baltimore County,Inpatient psychiatric,None,Adult,4,5,0
+1178,Oct 2026,Baltimore County,Outpatient / IOP,Transportation,Adult,2,2,0
+1179,Jul 2026,Baltimore City,Crisis stabilization,None,Child / youth,3,1,1
+1180,Sep 2025,Baltimore County,Residential,None,Child / youth,1,4,0
+1181,Nov 2025,Anne Arundel,Outpatient / IOP,None,Adult,4,1,1
+1182,Nov 2025,Prince George's,Outpatient / IOP,Insurance,Adult,4,8,0
+1183,Aug 2026,Baltimore City,Crisis stabilization,None,Child / youth,1,1,1
+1184,Jun 2026,Baltimore City,Crisis stabilization,None,Older adult,4,3,1
+1185,Feb 2025,Montgomery,Residential,Housing,Older adult,2,4,0
+1186,Mar 2025,Prince George's,Residential,Transportation,Adult,2,3,0
+1187,Apr 2025,Baltimore County,Outpatient / IOP,None,Adult,2,7,1
+1188,Jun 2026,Prince George's,Crisis stabilization,Transportation,Adult,6,3,0
+1189,Apr 2026,Anne Arundel,Outpatient / IOP,Housing,Adult,5,5,1
+1190,Apr 2025,Baltimore City,Residential,Insurance,Child / youth,1,2,1
+1191,Jul 2025,Prince George's,Crisis stabilization,None,Adult,1,2,1
+1192,Sep 2025,Baltimore County,Inpatient psychiatric,None,Adult,3,3,0
+1193,Nov 2025,Baltimore City,Outpatient / IOP,None,Adult,3,6,0
+1194,Feb 2025,Baltimore City,Crisis stabilization,None,Adult,5,1,1
+1195,Apr 2025,Baltimore City,Residential,Housing,Adult,5,4,0
+1196,Apr 2025,Anne Arundel,Residential,Housing,Adult,4,0,1
+1197,Dec 2025,Other counties,Residential,None,Adult,1,4,0
+1198,Jul 2026,Prince George's,Outpatient / IOP,None,Adult,4,4,0
+1199,Nov 2025,Baltimore County,Inpatient psychiatric,Insurance,Adult,3,4,1
+1200,Dec 2025,Anne Arundel,Inpatient psychiatric,None,Adult,3,3,1
+1201,Nov 2026,Other counties,Residential,Transportation,Adult,3,2,1
+1202,Sep 2025,Other counties,Inpatient psychiatric,None,Adult,3,2,1
+1203,Oct 2026,Prince George's,Inpatient psychiatric,Insurance,Adult,4,4,1
+1204,Jun 2026,Baltimore County,Outpatient / IOP,None,Child / youth,5,6,1
+1205,Jul 2026,Baltimore City,Inpatient psychiatric,None,Adult,2,1,0
+1206,Nov 2025,Montgomery,Inpatient psychiatric,None,Child / youth,1,2,1
+1207,Feb 2025,Baltimore City,Outpatient / IOP,None,Child / youth,2,7,1
+1208,Oct 2025,Prince George's,Outpatient / IOP,Housing,Adult,5,1,0
+1209,Nov 2026,Other counties,Inpatient psychiatric,Housing,Adult,4,0,1
+1210,Jul 2025,Prince George's,Outpatient / IOP,Transportation,Adult,1,3,0
+1211,Dec 2026,Baltimore County,Crisis stabilization,Housing,Adult,6,6,0
+1212,Jun 2026,Baltimore City,Crisis stabilization,None,Adult,5,1,1
+1213,Sep 2025,Baltimore County,Outpatient / IOP,Housing,Adult,2,5,0
+1214,Sep 2025,Other counties,Outpatient / IOP,Transportation,Older adult,4,5,0
+1215,Jan 2025,Other counties,Inpatient psychiatric,Housing,Adult,4,3,0
+1216,Aug 2025,Prince George's,Outpatient / IOP,None,Older adult,3,1,1
+1217,Jan 2026,Montgomery,Outpatient / IOP,None,Older adult,4,4,0
+1218,Jan 2026,Prince George's,Inpatient psychiatric,Insurance,Adult,1,1,0
+1219,Dec 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,2,1,1
+1220,Oct 2025,Prince George's,Crisis stabilization,None,Adult,1,2,0
+1221,Oct 2025,Baltimore City,Outpatient / IOP,Housing,Adult,1,0,1
+1222,Jan 2026,Baltimore County,Inpatient psychiatric,None,Older adult,4,0,0
+1223,Jul 2026,Other counties,Outpatient / IOP,None,Adult,4,6,0
+1224,Mar 2025,Prince George's,Inpatient psychiatric,None,Adult,2,4,1
+1225,Jul 2025,Montgomery,Crisis stabilization,Insurance,Adult,1,2,1
+1226,Sep 2025,Baltimore City,Outpatient / IOP,Housing,Child / youth,2,4,0
+1227,Sep 2025,Montgomery,Crisis stabilization,None,Adult,1,4,1
+1228,Jun 2025,Other counties,Outpatient / IOP,Housing,Adult,3,5,1
+1229,Dec 2025,Other counties,Outpatient / IOP,None,Older adult,5,2,1
+1230,Oct 2025,Prince George's,Inpatient psychiatric,Transportation,Child / youth,3,1,1
+1231,May 2026,Baltimore City,Residential,Transportation,Adult,5,0,0
+1232,Jul 2025,Baltimore County,Crisis stabilization,None,Adult,3,2,1
+1233,Apr 2026,Baltimore County,Residential,None,Older adult,2,1,0
+1234,Apr 2025,Baltimore City,Inpatient psychiatric,None,Adult,3,0,1
+1235,Jun 2025,Prince George's,Inpatient psychiatric,Housing,Older adult,2,4,1
+1236,Oct 2026,Baltimore County,Crisis stabilization,Housing,Child / youth,2,0,1
+1237,Oct 2026,Other counties,Residential,None,Older adult,5,2,0
+1238,Feb 2025,Anne Arundel,Outpatient / IOP,Housing,Adult,4,3,1
+1239,Jul 2025,Baltimore City,Crisis stabilization,None,Child / youth,4,2,1
+1240,Jul 2026,Baltimore County,Crisis stabilization,Housing,Child / youth,2,2,1
+1241,Nov 2026,Prince George's,Residential,None,Adult,3,5,0
+1242,May 2026,Baltimore City,Crisis stabilization,Housing,Adult,6,0,1
+1243,Apr 2026,Baltimore County,Outpatient / IOP,Housing,Adult,1,3,0
+1244,Feb 2026,Other counties,Inpatient psychiatric,Housing,Adult,2,1,1
+1245,Mar 2025,Baltimore County,Inpatient psychiatric,Insurance,Child / youth,3,4,0
+1246,Jul 2025,Anne Arundel,Residential,Housing,Adult,7,1,1
+1247,Apr 2026,Anne Arundel,Outpatient / IOP,Transportation,Adult,1,2,1
+1248,Apr 2025,Prince George's,Outpatient / IOP,Housing,Adult,3,5,0
+1249,Oct 2025,Baltimore City,Residential,None,Child / youth,3,1,1
+1250,Apr 2025,Montgomery,Outpatient / IOP,None,Older adult,1,5,1
+1251,Aug 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,2,1
+1252,Apr 2026,Montgomery,Outpatient / IOP,None,Adult,1,0,1
+1253,Jul 2025,Baltimore City,Inpatient psychiatric,Housing,Adult,5,5,0
+1254,Sep 2026,Montgomery,Inpatient psychiatric,None,Adult,1,1,0
+1255,Feb 2025,Baltimore County,Outpatient / IOP,None,Older adult,5,4,1
+1256,Jul 2026,Baltimore City,Crisis stabilization,Housing,Adult,1,3,0
+1257,Mar 2026,Montgomery,Residential,Transportation,Adult,3,0,1
+1258,Jul 2025,Anne Arundel,Outpatient / IOP,Insurance,Child / youth,3,3,1
+1259,Nov 2026,Montgomery,Residential,None,Adult,5,0,1
+1260,Oct 2025,Baltimore City,Outpatient / IOP,None,Adult,3,4,1
+1261,Apr 2025,Baltimore County,Outpatient / IOP,None,Adult,1,2,1
+1262,Feb 2025,Baltimore City,Inpatient psychiatric,None,Adult,1,1,0
+1263,Oct 2026,Prince George's,Outpatient / IOP,None,Older adult,4,2,1
+1264,Jun 2025,Baltimore County,Outpatient / IOP,Transportation,Older adult,2,4,0
+1265,Sep 2026,Baltimore City,Crisis stabilization,Housing,Adult,1,5,1
+1266,Aug 2026,Montgomery,Outpatient / IOP,Transportation,Child / youth,2,3,1
+1267,Oct 2026,Prince George's,Crisis stabilization,Insurance,Adult,4,2,1
+1268,Feb 2025,Baltimore County,Outpatient / IOP,None,Adult,5,3,1
+1269,Jan 2025,Prince George's,Crisis stabilization,Housing,Child / youth,2,3,1
+1270,Jul 2025,Prince George's,Outpatient / IOP,None,Adult,2,5,0
+1271,Aug 2026,Prince George's,Inpatient psychiatric,None,Child / youth,5,0,1
+1272,Mar 2026,Anne Arundel,Outpatient / IOP,None,Adult,5,4,1
+1273,Feb 2026,Prince George's,Crisis stabilization,Transportation,Child / youth,3,4,0
+1274,Dec 2026,Montgomery,Residential,None,Adult,1,1,1
+1275,Jan 2025,Baltimore City,Crisis stabilization,None,Child / youth,3,3,1
+1276,Jan 2026,Baltimore County,Crisis stabilization,Transportation,Adult,4,3,1
+1277,Apr 2025,Baltimore County,Outpatient / IOP,Housing,Adult,5,6,0
+1278,Dec 2025,Prince George's,Outpatient / IOP,Insurance,Child / youth,3,1,1
+1279,May 2025,Baltimore City,Crisis stabilization,Insurance,Adult,4,0,1
+1280,May 2025,Anne Arundel,Outpatient / IOP,None,Adult,4,1,1
+1281,Jun 2025,Baltimore City,Residential,Insurance,Adult,4,2,0
+1282,Jan 2026,Montgomery,Outpatient / IOP,None,Adult,3,6,1
+1283,Mar 2026,Other counties,Outpatient / IOP,Insurance,Adult,3,1,0
+1284,Jun 2026,Baltimore County,Outpatient / IOP,Insurance,Older adult,2,2,0
+1285,Jan 2026,Montgomery,Inpatient psychiatric,Housing,Older adult,6,0,1
+1286,Jun 2026,Prince George's,Outpatient / IOP,None,Adult,4,6,1
+1287,Nov 2026,Baltimore County,Crisis stabilization,Insurance,Adult,1,3,0
+1288,Apr 2025,Other counties,Residential,None,Adult,3,4,0
+1289,Nov 2025,Montgomery,Outpatient / IOP,Housing,Adult,2,0,1
+1290,Jul 2025,Anne Arundel,Crisis stabilization,Insurance,Child / youth,2,3,1
+1291,Jul 2025,Baltimore City,Outpatient / IOP,Transportation,Older adult,4,2,0
+1292,Oct 2026,Baltimore County,Inpatient psychiatric,None,Adult,3,1,0
+1293,Feb 2025,Prince George's,Inpatient psychiatric,Housing,Adult,1,1,0
+1294,Nov 2026,Montgomery,Crisis stabilization,None,Child / youth,2,4,1
+1295,May 2025,Montgomery,Outpatient / IOP,Insurance,Older adult,3,0,0
+1296,Mar 2025,Montgomery,Crisis stabilization,None,Adult,4,1,1
+1297,Apr 2026,Montgomery,Residential,None,Older adult,2,3,1
+1298,Feb 2026,Prince George's,Inpatient psychiatric,None,Older adult,1,2,1
+1299,Sep 2025,Prince George's,Crisis stabilization,Insurance,Adult,3,2,0
+1300,Feb 2026,Baltimore County,Crisis stabilization,None,Adult,1,2,1
+1301,Nov 2026,Baltimore County,Residential,Insurance,Adult,4,3,0
+1302,Apr 2025,Anne Arundel,Outpatient / IOP,None,Adult,3,3,0
+1303,Jun 2026,Anne Arundel,Outpatient / IOP,Transportation,Adult,3,4,1
+1304,Feb 2026,Baltimore City,Inpatient psychiatric,None,Adult,1,3,0
+1305,Jun 2026,Other counties,Residential,None,Adult,2,3,0
+1306,Jul 2025,Other counties,Outpatient / IOP,None,Older adult,3,2,1
+1307,Dec 2026,Montgomery,Outpatient / IOP,None,Adult,1,2,1
+1308,Aug 2026,Other counties,Inpatient psychiatric,Housing,Older adult,4,6,0
+1309,Dec 2026,Montgomery,Inpatient psychiatric,Transportation,Adult,6,5,1
+1310,Oct 2026,Baltimore City,Crisis stabilization,Housing,Adult,3,2,0
+1311,Jul 2026,Anne Arundel,Inpatient psychiatric,Insurance,Adult,3,3,1
+1312,Dec 2026,Montgomery,Outpatient / IOP,None,Adult,5,4,1
+1313,Feb 2025,Baltimore City,Crisis stabilization,None,Adult,3,3,0
+1314,May 2025,Baltimore County,Outpatient / IOP,Insurance,Older adult,2,2,0
+1315,Sep 2026,Montgomery,Outpatient / IOP,None,Adult,5,0,1
+1316,Jun 2026,Anne Arundel,Residential,None,Adult,3,4,0
+1317,Apr 2025,Baltimore County,Inpatient psychiatric,Housing,Adult,3,0,1
+1318,Nov 2026,Baltimore County,Inpatient psychiatric,None,Older adult,2,3,0
+1319,Oct 2025,Prince George's,Outpatient / IOP,None,Child / youth,4,4,1
+1320,Nov 2026,Baltimore County,Inpatient psychiatric,None,Adult,4,2,0
+1321,Jun 2025,Prince George's,Residential,Housing,Adult,2,2,0
+1322,May 2026,Anne Arundel,Residential,None,Adult,5,1,1
+1323,Jan 2026,Other counties,Outpatient / IOP,None,Older adult,3,2,0
+1324,Sep 2026,Prince George's,Outpatient / IOP,Housing,Older adult,1,6,0
+1325,May 2026,Montgomery,Outpatient / IOP,Housing,Adult,3,4,1
+1326,Apr 2025,Montgomery,Crisis stabilization,None,Older adult,3,4,1
+1327,Jan 2025,Baltimore City,Inpatient psychiatric,None,Adult,5,2,1
+1328,Dec 2025,Baltimore City,Outpatient / IOP,Transportation,Adult,2,4,1
+1329,Dec 2025,Montgomery,Outpatient / IOP,None,Older adult,5,1,1
+1330,Sep 2026,Baltimore City,Crisis stabilization,Transportation,Older adult,4,1,1
+1331,Sep 2026,Baltimore City,Crisis stabilization,Insurance,Adult,7,1,1
+1332,Sep 2025,Baltimore County,Crisis stabilization,Housing,Adult,5,2,1
+1333,Oct 2025,Other counties,Residential,Housing,Adult,4,0,0
+1334,Jul 2026,Other counties,Outpatient / IOP,Housing,Adult,2,6,0
+1335,Nov 2026,Montgomery,Inpatient psychiatric,Insurance,Adult,1,1,1
+1336,Jul 2026,Baltimore County,Outpatient / IOP,None,Child / youth,4,0,1
+1337,Mar 2026,Montgomery,Inpatient psychiatric,Insurance,Older adult,2,5,0
+1338,Mar 2025,Baltimore City,Outpatient / IOP,None,Adult,5,2,1
+1339,Nov 2026,Baltimore County,Inpatient psychiatric,None,Older adult,3,4,1
+1340,Feb 2025,Other counties,Residential,Housing,Older adult,3,1,0
+1341,Aug 2026,Baltimore City,Residential,Insurance,Adult,5,0,1
+1342,Aug 2025,Baltimore City,Residential,Insurance,Child / youth,3,5,0
+1343,Jul 2025,Anne Arundel,Residential,Housing,Adult,1,1,1
+1344,May 2026,Anne Arundel,Crisis stabilization,Insurance,Child / youth,5,0,1
+1345,Jun 2025,Anne Arundel,Residential,Housing,Adult,5,3,1
+1346,Nov 2025,Baltimore City,Crisis stabilization,None,Child / youth,4,1,1
+1347,Sep 2025,Prince George's,Inpatient psychiatric,Insurance,Child / youth,5,1,1
+1348,Jun 2025,Anne Arundel,Residential,Transportation,Adult,4,5,0
+1349,Jul 2026,Other counties,Outpatient / IOP,None,Older adult,5,2,1
+1350,Aug 2025,Prince George's,Inpatient psychiatric,Housing,Adult,3,1,1
+1351,Jun 2025,Baltimore City,Crisis stabilization,None,Child / youth,1,7,1
+1352,Jun 2026,Baltimore County,Outpatient / IOP,Housing,Adult,2,3,1
+1353,May 2025,Other counties,Residential,Housing,Older adult,3,0,0
+1354,Apr 2025,Other counties,Residential,None,Older adult,2,4,1
+1355,Aug 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,1,3,1
+1356,Feb 2025,Baltimore City,Crisis stabilization,Transportation,Child / youth,4,3,0
+1357,Mar 2026,Other counties,Crisis stabilization,None,Adult,2,2,0
+1358,Sep 2026,Prince George's,Inpatient psychiatric,None,Adult,6,3,1
+1359,Apr 2025,Baltimore City,Outpatient / IOP,Insurance,Adult,1,4,1
+1360,Dec 2026,Prince George's,Outpatient / IOP,None,Adult,5,3,1
+1361,Dec 2025,Montgomery,Inpatient psychiatric,Insurance,Child / youth,2,4,0
+1362,May 2025,Baltimore County,Crisis stabilization,None,Adult,1,3,0
+1363,Jul 2025,Montgomery,Inpatient psychiatric,Housing,Adult,3,3,0
+1364,Aug 2025,Baltimore City,Inpatient psychiatric,None,Older adult,4,0,0
+1365,Jul 2025,Baltimore City,Crisis stabilization,None,Adult,3,1,1
+1366,Feb 2026,Prince George's,Inpatient psychiatric,None,Child / youth,1,2,1
+1367,Sep 2025,Prince George's,Inpatient psychiatric,None,Child / youth,1,0,1
+1368,Mar 2026,Baltimore City,Outpatient / IOP,Insurance,Adult,6,3,1
+1369,Jul 2026,Baltimore County,Crisis stabilization,None,Adult,4,3,0
+1370,Apr 2025,Prince George's,Outpatient / IOP,Housing,Child / youth,1,2,0
+1371,Aug 2026,Baltimore City,Crisis stabilization,Insurance,Child / youth,1,3,1
+1372,Mar 2026,Montgomery,Outpatient / IOP,None,Child / youth,3,5,1
+1373,May 2026,Montgomery,Residential,Insurance,Adult,2,4,1
+1374,May 2025,Prince George's,Residential,None,Adult,4,1,1
+1375,Apr 2026,Baltimore County,Inpatient psychiatric,Insurance,Older adult,2,3,1
+1376,Aug 2025,Anne Arundel,Outpatient / IOP,Insurance,Older adult,2,2,1
+1377,May 2025,Baltimore County,Inpatient psychiatric,None,Older adult,4,0,1
+1378,Dec 2026,Other counties,Residential,None,Older adult,3,1,0
+1379,Nov 2026,Anne Arundel,Outpatient / IOP,Housing,Child / youth,4,3,1
+1380,Apr 2026,Baltimore County,Outpatient / IOP,None,Older adult,3,5,1
+1381,May 2026,Baltimore City,Inpatient psychiatric,None,Adult,1,4,1
+1382,Jun 2025,Baltimore City,Outpatient / IOP,None,Adult,4,2,1
+1383,Nov 2026,Montgomery,Outpatient / IOP,None,Older adult,5,5,1
+1384,Jul 2026,Montgomery,Inpatient psychiatric,None,Adult,3,1,1
+1385,Aug 2026,Baltimore County,Crisis stabilization,None,Adult,1,5,0
+1386,Mar 2026,Baltimore City,Inpatient psychiatric,Housing,Child / youth,2,3,1
+1387,Aug 2025,Prince George's,Inpatient psychiatric,Insurance,Child / youth,3,3,1
+1388,Aug 2025,Montgomery,Residential,Insurance,Adult,4,2,0
+1389,Nov 2026,Montgomery,Crisis stabilization,Transportation,Adult,2,3,1
+1390,Jun 2026,Montgomery,Residential,Insurance,Adult,1,1,0
+1391,Mar 2025,Montgomery,Crisis stabilization,Housing,Older adult,3,1,0
+1392,Oct 2025,Baltimore County,Outpatient / IOP,None,Older adult,4,4,1
+1393,Jul 2025,Other counties,Inpatient psychiatric,None,Adult,4,3,0
+1394,Dec 2026,Baltimore City,Crisis stabilization,None,Older adult,4,0,1
+1395,Mar 2025,Baltimore County,Residential,Housing,Adult,4,1,0
+1396,Jan 2025,Other counties,Residential,None,Older adult,1,0,1
+1397,Jan 2025,Montgomery,Outpatient / IOP,None,Adult,3,0,1
+1398,Jan 2025,Anne Arundel,Crisis stabilization,Transportation,Child / youth,4,0,1
+1399,Aug 2025,Baltimore City,Crisis stabilization,None,Child / youth,3,2,1
+1400,May 2026,Baltimore City,Crisis stabilization,Insurance,Adult,4,5,1
+1401,Mar 2025,Other counties,Residential,None,Adult,4,1,1
+1402,Jan 2026,Baltimore City,Inpatient psychiatric,Transportation,Older adult,3,3,0
+1403,Dec 2026,Baltimore City,Outpatient / IOP,None,Adult,3,3,0
+1404,Nov 2025,Prince George's,Crisis stabilization,Housing,Older adult,1,3,0
+1405,Jul 2025,Baltimore County,Residential,Insurance,Adult,3,3,0
+1406,Apr 2025,Baltimore County,Inpatient psychiatric,None,Adult,2,8,0
+1407,Sep 2025,Prince George's,Residential,None,Adult,1,5,0
+1408,Dec 2025,Montgomery,Outpatient / IOP,Housing,Child / youth,5,2,1
+1409,Apr 2025,Baltimore County,Outpatient / IOP,Transportation,Older adult,1,3,0
+1410,Apr 2026,Baltimore County,Crisis stabilization,None,Adult,3,0,1
+1411,May 2025,Baltimore City,Outpatient / IOP,Housing,Adult,3,2,0
+1412,Dec 2025,Montgomery,Inpatient psychiatric,None,Adult,4,5,1
+1413,Jun 2025,Prince George's,Crisis stabilization,Insurance,Adult,1,5,0
+1414,Nov 2026,Baltimore City,Inpatient psychiatric,Insurance,Adult,4,2,1
+1415,Mar 2025,Montgomery,Outpatient / IOP,Housing,Child / youth,1,1,0
+1416,Jun 2026,Baltimore City,Residential,None,Adult,3,0,1
+1417,Sep 2025,Anne Arundel,Crisis stabilization,Insurance,Adult,5,2,1
+1418,May 2025,Baltimore County,Residential,Housing,Child / youth,2,3,0
+1419,Dec 2025,Baltimore County,Outpatient / IOP,Transportation,Adult,1,2,1
+1420,Feb 2025,Montgomery,Outpatient / IOP,Insurance,Adult,5,2,1
+1421,May 2026,Baltimore City,Inpatient psychiatric,None,Adult,4,4,1
+1422,Mar 2025,Prince George's,Inpatient psychiatric,None,Older adult,3,2,1
+1423,Nov 2026,Baltimore County,Residential,None,Child / youth,1,0,1
+1424,Oct 2026,Montgomery,Outpatient / IOP,None,Adult,1,6,0
+1425,Dec 2025,Prince George's,Inpatient psychiatric,Transportation,Child / youth,1,2,0
+1426,Nov 2026,Baltimore County,Residential,None,Child / youth,4,2,1
+1427,May 2026,Baltimore County,Crisis stabilization,None,Adult,1,6,1
+1428,Feb 2026,Montgomery,Crisis stabilization,None,Child / youth,3,3,1
+1429,Mar 2026,Baltimore City,Residential,Insurance,Adult,2,4,0
+1430,Oct 2026,Baltimore City,Outpatient / IOP,None,Older adult,2,5,1
+1431,Jan 2025,Other counties,Residential,None,Older adult,2,4,0
+1432,Nov 2026,Prince George's,Inpatient psychiatric,Insurance,Adult,1,0,0
+1433,May 2025,Baltimore City,Crisis stabilization,Insurance,Older adult,3,2,0
+1434,Aug 2026,Baltimore County,Residential,None,Adult,2,4,1
+1435,Aug 2026,Prince George's,Crisis stabilization,None,Adult,4,0,1
+1436,Oct 2026,Baltimore County,Crisis stabilization,Transportation,Child / youth,3,1,0
+1437,Jul 2025,Prince George's,Crisis stabilization,Insurance,Adult,5,1,0
+1438,Dec 2026,Baltimore County,Outpatient / IOP,None,Adult,6,4,1
+1439,Oct 2026,Prince George's,Inpatient psychiatric,Housing,Older adult,4,0,1
+1440,Dec 2026,Prince George's,Outpatient / IOP,Insurance,Adult,4,1,1
+1441,Nov 2026,Baltimore County,Crisis stabilization,Transportation,Older adult,2,0,1
+1442,Aug 2026,Baltimore City,Outpatient / IOP,None,Adult,3,3,1
+1443,May 2025,Montgomery,Inpatient psychiatric,Insurance,Child / youth,4,7,0
+1444,Jan 2025,Baltimore County,Residential,Housing,Older adult,2,6,0
+1445,Aug 2025,Anne Arundel,Crisis stabilization,Insurance,Adult,2,2,1
+1446,Oct 2025,Anne Arundel,Outpatient / IOP,Transportation,Adult,5,2,0
+1447,Feb 2026,Baltimore County,Inpatient psychiatric,None,Adult,1,0,1
+1448,Jan 2026,Anne Arundel,Outpatient / IOP,Housing,Adult,4,4,1
+1449,Apr 2026,Baltimore County,Residential,Insurance,Adult,3,3,1
+1450,Jan 2025,Baltimore City,Inpatient psychiatric,None,Adult,2,6,0
+1451,Jan 2025,Anne Arundel,Inpatient psychiatric,None,Adult,6,3,1
+1452,Aug 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,4,4,0
+1453,Dec 2025,Other counties,Outpatient / IOP,None,Adult,1,0,1
+1454,Dec 2025,Baltimore County,Outpatient / IOP,None,Adult,1,2,1
+1455,Nov 2026,Baltimore County,Outpatient / IOP,Transportation,Adult,2,4,0
+1456,Apr 2026,Prince George's,Crisis stabilization,Housing,Adult,1,1,0
+1457,Mar 2026,Anne Arundel,Outpatient / IOP,None,Adult,4,0,1
+1458,Jun 2026,Other counties,Crisis stabilization,None,Adult,4,3,1
+1459,Sep 2025,Prince George's,Inpatient psychiatric,Insurance,Adult,3,0,0
+1460,Dec 2025,Montgomery,Outpatient / IOP,None,Adult,1,0,1
+1461,Jul 2026,Prince George's,Outpatient / IOP,Housing,Adult,1,0,1
+1462,Oct 2026,Prince George's,Residential,Insurance,Child / youth,7,2,1
+1463,Mar 2026,Baltimore City,Outpatient / IOP,Insurance,Child / youth,3,6,0
+1464,Nov 2026,Baltimore City,Crisis stabilization,None,Child / youth,4,2,1
+1465,Jun 2025,Baltimore County,Crisis stabilization,None,Older adult,1,4,1
+1466,Jun 2026,Baltimore City,Residential,None,Older adult,3,2,0
+1467,Feb 2025,Montgomery,Residential,Housing,Adult,2,2,0
+1468,Oct 2025,Anne Arundel,Crisis stabilization,Transportation,Adult,7,2,0
+1469,Dec 2025,Anne Arundel,Outpatient / IOP,Insurance,Child / youth,2,5,0
+1470,Oct 2026,Other counties,Outpatient / IOP,None,Adult,3,2,1
+1471,Mar 2025,Baltimore County,Inpatient psychiatric,Transportation,Child / youth,3,2,0
+1472,Feb 2026,Baltimore County,Inpatient psychiatric,Housing,Adult,4,2,1
+1473,Apr 2025,Baltimore County,Crisis stabilization,None,Adult,4,3,0
+1474,Aug 2025,Anne Arundel,Crisis stabilization,None,Older adult,3,3,0
+1475,Feb 2026,Prince George's,Inpatient psychiatric,None,Adult,6,3,1
+1476,Dec 2026,Anne Arundel,Inpatient psychiatric,None,Child / youth,3,0,1
+1477,Apr 2025,Baltimore County,Residential,None,Adult,3,2,1
+1478,Apr 2026,Other counties,Crisis stabilization,None,Adult,3,2,1
+1479,Apr 2025,Prince George's,Crisis stabilization,Transportation,Child / youth,1,3,0
+1480,Nov 2026,Anne Arundel,Residential,Insurance,Adult,1,2,0
+1481,Dec 2025,Baltimore County,Residential,Housing,Child / youth,2,0,0
+1482,Jun 2026,Baltimore City,Crisis stabilization,None,Child / youth,2,2,0
+1483,Sep 2025,Other counties,Outpatient / IOP,Transportation,Adult,2,5,0
+1484,Dec 2026,Baltimore County,Inpatient psychiatric,Housing,Adult,6,3,1
+1485,Nov 2026,Prince George's,Inpatient psychiatric,Housing,Child / youth,4,3,0
+1486,Oct 2026,Montgomery,Outpatient / IOP,Insurance,Adult,1,1,1
+1487,Aug 2025,Baltimore County,Crisis stabilization,Insurance,Adult,5,2,1
+1488,Aug 2026,Montgomery,Outpatient / IOP,Housing,Adult,1,0,1
+1489,Aug 2026,Other counties,Residential,None,Adult,1,6,0
+1490,Dec 2026,Baltimore County,Residential,Housing,Adult,2,1,0
+1491,Jan 2026,Baltimore City,Outpatient / IOP,Transportation,Adult,1,1,1
+1492,Dec 2026,Baltimore City,Outpatient / IOP,Insurance,Older adult,1,0,1
+1493,May 2026,Anne Arundel,Outpatient / IOP,None,Adult,2,2,1
+1494,Oct 2025,Montgomery,Outpatient / IOP,None,Adult,1,0,1
+1495,Feb 2025,Baltimore County,Outpatient / IOP,Insurance,Older adult,4,3,0
+1496,Jan 2026,Baltimore City,Inpatient psychiatric,None,Adult,1,9,0
+1497,Sep 2025,Other counties,Residential,None,Adult,1,1,1
+1498,Jul 2025,Montgomery,Inpatient psychiatric,None,Adult,3,4,0
+1499,Aug 2025,Montgomery,Outpatient / IOP,Insurance,Adult,6,0,1
+1500,Apr 2025,Prince George's,Outpatient / IOP,Insurance,Adult,2,4,0
